@@ -32,7 +32,7 @@
  - Habilitar Ssh: Instalar
   - `openssh`
  - Para poder usar git de forma eficiente hay que habilitar la [llave privada ssh](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/). 
- - Configurar Ficheros Ocultos (dotfiles): https://github.com/pierregermain/MyLinux/tree/master/dotfiles
+ - Configurar Ficheros Ocultos (dotfiles): https://github.com/pierregermain/MyTux/tree/master/dotfiles
 
 ### Office
   - PDF: simplemente con `Chromium` puedes leer PDF's
