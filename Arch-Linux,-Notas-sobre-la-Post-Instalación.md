@@ -1,0 +1,57 @@
+### Tareas realizadas en Arch linux 
+
+### Básico (Arch Linux 2016.04)
+ - Instalar un Entorno gráfico
+    - `cp /etc/X11/xinit/xinitrc ~/.xinitrc` para poder usar un entorno gráfico tipo XFCE
+ - InstalarNavegado web
+   - chromium
+ - Instalar Logitech Marble Mouse
+   - Meter en `/etc/X11/xorg.conf.d` mi configuración del Logitech Marble Mouse (`10-evdev.conf`). Más info en  [mi wiki](https://github.com/pierregermain/MyLinux/wiki/Logitech-Marble-Mouse)
+ - Instalar Sonido 
+    - pulseaudio
+    - alsa-utils
+    - pavucontrol
+ - Para montar USB's instalar
+    -  `udisks2`
+    -  `gvfs` (es un daemon, mejor usar un mount Tool solo para montar para ahorrar RAM)
+    - ~~instalar `udevil`~~
+    -  `thunar-volman`
+ - Para montar Particiones. `vi /etc/fstab`
+ - Instalar Editor de Textos
+    - `gvim` ~~`neovim`~~
+    - ~~[xsel](http://www.vergenet.net/~conrad/software/xsel/) para acceder desde la terminal al clipboard~~
+ - Habilitar Wireless. Ver MAC
+  - `wireless_tools` instala *iwconfig*
+ - Instalar programa de Particionado
+  - `gparted`
+
+### Git, Dotfiles (Arch Linux 2017.01)
+
+ - Instalar programa de Versionado
+  - `git`
+ - Habilitar Ssh: Instalar
+  - `openssh`
+ - Para poder usar git de forma eficiente hay que habilitar la [llave privada ssh](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/). 
+ - Configurar Ficheros Ocultos (dotfiles): https://github.com/pierregermain/MyLinux/tree/master/dotfiles
+
+### Office
+  - PDF: simplemente con `Chromium` puedes leer PDF's
+  - `libreoffice-still `
+
+### Mi CV en Markdown
+  - Realizo mi CV con [pandoc_resume de mszep](https://github.com/mszep/pandoc_resume). Para ello necesitamos `pandoc`
+  - Vamos a necesitar paquetes de AUR, entonces:
+    - Instalar [yaourt](https://archlinux.fr/yaourt-en)
+    - [context-minimals-git](https://aur.archlinux.org/packages/context-minimals-git/) del AUR. Una vez instalado no olvidar hacer:
+      - source /opt/context-minimals/setuptex
+      - mtxrun --generate
+
+
+---
+
+ - TODO Ficheros importantes encriptados, particion encriptada
+ - TODO Gnotes
+ - TODO Thunderbird
+ - TODO Mutt
+ - TODO Links Simbolicos
+ - TODO Realizar git pull recursivamente en muchas carpetas

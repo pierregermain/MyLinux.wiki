@@ -1,0 +1,57 @@
+# Vim Gui
+
+### Linux Mint (Ubuntu 14.04)
+
+##### Download Vim
+```
+git clone https://github.com/vim/vim.git
+
+sudo apt-get install libncurses5-dev libgnome2-dev libgnomeui-dev \
+  libgtk2.0-dev libatk1.0-dev libbonoboui2-dev \
+  libcairo2-dev libx11-dev libxpm-dev libxt-dev
+
+```
+
+##### If you want *lua support*
+
+1 - Download
+```
+sudo apt-get install liblua5.1-dev
+```
+Binaries at Binaries at http://lua-users.org/wiki/LuaBinaries
+
+2 - Copy Files
+*copy all files from `/usr/include/lua5.1/` to `/usr/include/lua5.1/include/`*
+
+3 - Make symlink
+
+```
+sudo ln -s /usr/lib/x86_64-linux-gnu/liblua5.1.so /usr/local/lib/liblua.so
+```
+
+### Installing Vim
+
+```
+cd vim
+cd src
+make distclean
+
+###### Without Lua Support
+./configure --with-features=huge --enable-gui=auto
+
+###### With Lua Support
+./configure --with-feature=huge --enable-gui=auto --enable-luainterp=yes --with-lua-prefix=/usr/include/lua5.1
+
+make
+sudo make install
+```
+
+### Did it work?
+
+```
+vim --version
+vim --version|grep lua
+```
+
+
+If not working search for a file called `config.log`
