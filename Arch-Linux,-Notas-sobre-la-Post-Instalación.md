@@ -51,6 +51,12 @@ y `set clipboard=unnamedplus`
 ### Video
   - Para grabar tutoriales: `simplescreenrecorder`
   - Para ver videos: `mpv`
+  - Para activar micrófono interno: abrir `pavucontrol` y habilitar duplex en configruation.
+
+TODO
+
+
+  - Editar videos http://www.openshotvideo.com/
 
 ---
 
