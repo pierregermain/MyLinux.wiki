@@ -21,7 +21,6 @@ En este Wiki apunto las tareas que he realizado en mi última instalación de Ar
  - Para montar Particiones. `vi /etc/fstab`
  - Instalar Editor de Textos
     - `gvim` ~~`neovim`~~
-    - ~~[xsel](http://www.vergenet.net/~conrad/software/xsel/) para acceder desde la terminal al clipboard~~
  - Habilitar Wireless. Ver MAC
   - `wireless_tools` instala *iwconfig*
  - Instalar programa de Particionado
