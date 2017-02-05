@@ -48,6 +48,8 @@ y `set clipboard=unnamedplus`
       - source /opt/context-minimals/setuptex
       - mtxrun --generate
 
+### Video
+  - Para grabar tutoriales: `simplescreenrecorder`
 
 ---
 
