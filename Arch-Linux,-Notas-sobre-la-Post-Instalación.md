@@ -50,6 +50,7 @@ y `set clipboard=unnamedplus`
 
 ### Video
   - Para grabar tutoriales: `simplescreenrecorder`
+  - Para ver videos: `mpv`
 
 ---
 
