@@ -55,3 +55,4 @@
  - TODO Mutt
  - TODO Links Simbolicos
  - TODO Realizar git pull recursivamente en muchas carpetas
+ - TODO Gestion contraseñas
