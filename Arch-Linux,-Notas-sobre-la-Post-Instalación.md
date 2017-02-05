@@ -20,7 +20,8 @@ En este Wiki apunto las tareas que he realizado en mi última instalación de Ar
     -  `thunar-volman`
  - Para montar Particiones. `vi /etc/fstab`
  - Instalar Editor de Textos
-    - `gvim` ~~`neovim`~~
+    - `gvim`. Crear el `.vimrc` con `source /usr/share/vim/vim80/defaults.vim`
+y `set clipboard=unnamedplus`
  - Habilitar Wireless. Ver MAC
   - `wireless_tools` instala *iwconfig*
  - Instalar programa de Particionado
