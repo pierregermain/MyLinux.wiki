@@ -58,3 +58,4 @@ y `set clipboard=unnamedplus`
  - TODO Links Simbolicos
  - TODO Realizar git pull recursivamente en muchas carpetas
  - TODO Gestion contraseñas
+ - TODO Manejador de clipboard https://github.com/cdown/clipmenu/
