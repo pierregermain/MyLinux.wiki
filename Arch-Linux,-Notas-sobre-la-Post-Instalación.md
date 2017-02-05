@@ -1,5 +1,7 @@
 ### Tareas realizadas en Arch linux 
 
+En este Wiki apunto las tareas que he realizado en mi última instalación de Arch Linux. He intentado hacer una instalación minimalista, instalando pocos paquetes. En algunos casos (cómo por ejemplo para el caso del uso de pandoc_resume) no tuve paciencia y he tenido que instalar bastantes paquetes derivados.
+
 ### Básico (Arch Linux 2016.04)
  - Instalar un Entorno gráfico
     - `cp /etc/X11/xinit/xinitrc ~/.xinitrc` para poder usar un entorno gráfico tipo XFCE
