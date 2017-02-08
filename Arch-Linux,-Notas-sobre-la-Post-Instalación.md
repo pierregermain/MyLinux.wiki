@@ -53,6 +53,7 @@ En este Wiki apunto las tareas que he realizado en mi última instalación de Ar
   - Para grabar tutoriales: `simplescreenrecorder`
   - Para ver videos: `mpv`
   - Para activar micrófono interno: abrir `pavucontrol` y habilitar duplex en configruation.
+  - Para presentaciones minimalistas: http://tools.suckless.org/sent/
 
 TODO
 
