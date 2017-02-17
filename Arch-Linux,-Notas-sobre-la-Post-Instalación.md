@@ -55,18 +55,18 @@ En este Wiki apunto las tareas que he realizado en mi última instalación de Ar
   - Para activar micrófono interno: abrir `pavucontrol` y habilitar duplex en configruation.
   - Para presentaciones minimalistas: http://tools.suckless.org/sent/
 
-TODO
+### LAMP
+  - Ver mis tutoriales en youtube.
 
 
-  - Editar videos http://www.openshotvideo.com/
+TODO's
 
----
-
+ - TODO Editar videos http://www.openshotvideo.com/
  - TODO Ficheros importantes encriptados, particion encriptada
  - TODO Gnotes
  - TODO Thunderbird
  - TODO Mutt
  - TODO Links Simbolicos
  - TODO Realizar git pull recursivamente en muchas carpetas
- - TODO Gestion contraseñas
+ - TODO Gestión contraseñas
  - TODO Manejador de clipboard https://github.com/cdown/clipmenu/
