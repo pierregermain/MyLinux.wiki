@@ -54,6 +54,7 @@ En este Wiki apunto las tareas que he realizado en mi última instalación de Ar
   - Para ver videos: `mpv`
   - Para activar micrófono interno: abrir `pavucontrol` y habilitar duplex en configruation.
   - Para presentaciones minimalistas: http://tools.suckless.org/sent/
+  - `xfce4-screenshooter` para pantallazos
 
 ### LAMP
   - Ver mis tutoriales en youtube.
