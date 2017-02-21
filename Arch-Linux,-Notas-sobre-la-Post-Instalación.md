@@ -56,6 +56,16 @@ En este Wiki apunto las tareas que he realizado en mi última instalación de Ar
   - Para presentaciones minimalistas: http://tools.suckless.org/sent/
   - `xfce4-screenshooter` para pantallazos
 
+### Configurar sudo
+  - Para ciertos comandos (por ejemplo `wifi-menu`) me cansa tener que meter la contraseña todo el rato. Hacer `visudo` y descomentar/modificar la siguiente parte del fichero:
+
+```
+## Same thing without a password
+%wheel ALL=(ALL) NOPASSWD: /usr/bin/wifi-menu
+```
+
+Esto lo que hace es que todos los usuarios que pertenecen a *wheel* puedan conectarse a internet sin contraseña.
+
 ### LAMP
   - Ver mis tutoriales en youtube.
 
