@@ -57,10 +57,10 @@ Esto me funciona:
 
 Desde la terminal
 
-`
+```
 xrandr --output eDP-1 --brightness 0.1
 xrandr --output eDP-1 --brightness 0.7
 xrandr --output eDP-1 --brightness 1
-`
+```
 
 Cuando funcionó arranque con GRUB usando `acpi_backlight=video`
