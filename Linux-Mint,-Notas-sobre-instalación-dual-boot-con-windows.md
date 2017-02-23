@@ -1,6 +1,6 @@
 # Creación del USB
 
-Hacerlo desde Linux Mint con `Usb Image Writer`
+Preferentemente desde Linux Mint con `Usb Image Writer`. SIno busca en la wiki de Linux Mint uso de `dd`
 
 # Particionado
 
