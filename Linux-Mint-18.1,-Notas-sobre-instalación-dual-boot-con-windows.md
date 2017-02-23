@@ -36,7 +36,10 @@ y ya debe mostrarse Windows en Grub :)
 
 # Display
 
+### Estado
 ```
 inxi -Fx
+sudo systemctl status systemd-backlight@backlight:acpi_video0.service
+
 
 ```
