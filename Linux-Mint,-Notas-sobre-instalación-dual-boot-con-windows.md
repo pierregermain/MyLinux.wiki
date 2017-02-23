@@ -8,13 +8,16 @@ Hacer shrink desde windows. Crear dos particiones pero no formatearlas
 
 # Instalación
 
+## Boot
 Arrancar el sistema, presionar a saco (Esc o F12)
+Usar UEFI
+
+## Instalación
 
 Instalar, una partición para root, otra para home
-
 No hace falta swap en nuevas computadoras
 
-# Windows ya no esta !!!
+# Windows ya no esta, no sale en grub !!!
 
 NTA, haz esto:
 
