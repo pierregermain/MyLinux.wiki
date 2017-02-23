@@ -1,3 +1,10 @@
+# Hardware Usado
+
+```
+HP Zbook bla bla bla
+```
+
+
 # Creación del USB
 
 Preferentemente desde Linux Mint con `Usb Image Writer`. SIno busca en la wiki de Linux Mint uso de `dd`
@@ -43,3 +50,11 @@ sudo systemctl status systemd-backlight@backlight:acpi_video0.service
 
 
 ```
+
+### Cambio de Brightness
+
+Esto me funciona:
+
+Desde la terminal
+
+`
