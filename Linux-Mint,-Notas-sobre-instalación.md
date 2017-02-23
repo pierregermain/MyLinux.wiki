@@ -1,0 +1,33 @@
+# Creación del USB
+
+Hacerlo desde Linux Mint con `Usb Image Writer`
+
+# Particionado
+
+Hacer shrink desde windows. Crear dos particiones pero no formatearlas
+
+# Instalación
+
+Arrancar el sistema, presionar a saco (Esc o F12)
+
+Instalar, una partición para root, otra para home
+
+No hace falta swap en nuevas computadoras
+
+# Windows ya no esta !!!
+
+NTA, haz esto:
+
+```
+sudo os-prober 
+```
+Te va mostar un mensaje tipo *Windows Chain loader*
+
+Ahora haz esto
+
+```
+sudo update-grub
+```
+
+y ya debe mostrarse Windows en Grub :)
+
