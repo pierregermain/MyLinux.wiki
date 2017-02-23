@@ -34,3 +34,9 @@ sudo update-grub
 
 y ya debe mostrarse Windows en Grub :)
 
+# Display
+
+```
+inxi -Fx
+
+```
