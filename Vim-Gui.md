@@ -1,7 +1,12 @@
 # Vim Gui
 
-### Linux Mint 17 (Ubuntu 14.04)
+# Tested on:
 
+```
+This installs Vim 8 on
+Linux Mint 17 (Ubuntu 14.04)
+Linux Mint 18 (Ubuntu 16.04)
+```
 ##### Download Vim
 ```
 git clone https://github.com/vim/vim.git
