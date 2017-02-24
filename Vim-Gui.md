@@ -1,6 +1,6 @@
 # Vim Gui
 
-### Linux Mint (Ubuntu 14.04)
+### Linux Mint 17 (Ubuntu 14.04)
 
 ##### Download Vim
 ```
