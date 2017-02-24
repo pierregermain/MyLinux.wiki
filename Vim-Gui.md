@@ -3,7 +3,7 @@
 # Tested on:
 
 ```
-This installs Vim 8 on
+This installs Vim 8.0 on
 Linux Mint 17 (Ubuntu 14.04)
 Linux Mint 18 (Ubuntu 16.04)
 ```
