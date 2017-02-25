@@ -63,4 +63,4 @@ xrandr --output eDP-1 --brightness 0.7
 xrandr --output eDP-1 --brightness 1
 ```
 
-Cuando funcionó arranque con GRUB usando `acpi_backlight=video`
+~~Cuando funcionó arranque con GRUB usando `acpi_backlight=video`~~
