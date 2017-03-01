@@ -2,29 +2,19 @@
 
 Activate Scroll functionality =)
 
-### Arch Linux
+## For Arch Linux
 
 ```
-# /etc/X11/xorg.conf.d/10-evdev.conf
-
-Section "InputClass"
-        Identifier  "Marble Mouse"
-        MatchProduct "Logitech USB Trackball"
-        # Swap middle button with the small left button
-        Option "ButtonMapping"      "1 9 3 4 5 6 7 2 8"
-        # Emulate Wheel with the big right button
-        Option "EmulateWheel" "true"
-        Option "EmulateWheelButton" "3"
-        Option "XAxisMapping" "6 7"
-        Option "Emulate3Buttons" "true"
-EndSection
+sudo vi /etc/X11/xorg.conf.d/10-evdev.conf
 ```
 
-### Linux Mint
+## For Linux Mint
 ```
 cd /usr/share/X11/xorg.conf.d/
 sudo vi 50-marblemouse.conf
 ```
+
+### The Code
 
 The following activates the scroll with the little right button
 
