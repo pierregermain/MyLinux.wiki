@@ -9,9 +9,9 @@ sudo vi /etc/X11/xorg.conf.d/10-evdev.conf
 ```
 
 ### For Linux Mint
+
 ```
-cd /usr/share/X11/xorg.conf.d/
-sudo vi 50-marblemouse.conf
+sudo vi /usr/share/X11/xorg.conf.d/50-marblemouse.conf
 ```
 
 ## The Code
