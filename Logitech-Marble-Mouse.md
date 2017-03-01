@@ -2,19 +2,19 @@
 
 Activate Scroll functionality =)
 
-## For Arch Linux
+### For Arch Linux
 
 ```
 sudo vi /etc/X11/xorg.conf.d/10-evdev.conf
 ```
 
-## For Linux Mint
+### For Linux Mint
 ```
 cd /usr/share/X11/xorg.conf.d/
 sudo vi 50-marblemouse.conf
 ```
 
-### The Code
+## The Code
 
 The following activates the scroll with the little right button
 
