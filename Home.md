@@ -1,5 +1,11 @@
 # Trucos:
 
+### Recent Files
+
+recent:///
+
+
+
 ### SSD
    - Bajarle el SWAP si usas SSD
 
