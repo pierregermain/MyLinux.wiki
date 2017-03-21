@@ -67,6 +67,11 @@ En este Wiki apunto las tareas que he realizado en mi última instalación de Ar
 
 Esto lo que hace es que todos los usuarios que pertenecen a *wheel* puedan conectarse a internet sin contraseña.
 
+### Musica
+
+ - quodlibet
+
+
 ### LAMP
   - Ver mis tutoriales en youtube.
 
