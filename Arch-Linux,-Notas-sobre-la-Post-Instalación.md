@@ -69,6 +69,7 @@ Esto lo que hace es que todos los usuarios que pertenecen a *wheel* puedan conec
 
 ### Musica
 
+ - modificar /etc/fstab para montar automáticamente MUZ
  - quodlibet
 
 
