@@ -27,3 +27,9 @@ recent:///
 ```
 sudo apt-get install freeciv-client-gtk freeciv-sound freeciv-server
 ```
+
+# Gimp Plugins
+
+https://github.com/auris/gimp-save-for-web
+https://github.com/alessandrofrancesconi/gimp-plugin-bimp
+
