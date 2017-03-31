@@ -51,7 +51,7 @@ Scrolldown y click
 xdotool key --clearmodifiers super+Left \
 && xdotool key End \
 && xdotool click 1 \
-&& xdotool key --clearmodifiers super+Right
+&& xdotool key --clearmodifiers super+Right \
 && xdotool key Up
 ```
 
