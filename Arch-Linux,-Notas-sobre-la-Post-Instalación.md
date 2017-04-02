@@ -79,6 +79,7 @@ Esto lo que hace es que todos los usuarios que pertenecen a *wheel* puedan conec
 
 TODO's
 
+ - TODO Firewall Gufw
  - TODO Editar videos http://www.openshotvideo.com/
  - TODO Ficheros importantes encriptados, particion encriptada
  - TODO Gnotes
