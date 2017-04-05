@@ -1,0 +1,49 @@
+# Integrar Vim con Bash
+
+Seguir las instrucciones de http://vim.sourceforge.net/scripts/script.php?script_id=365
+
+Esta dpm!
+
+# Regular Expresions in Bash
+
+```
+#OPEN REGEX 
+shopt -s extglob
+
+# Example 1
+mv !(onix*|contrib*) contrib
+
+# Example 2
+ls !(upload*)
+sudo rm !(upload*)
+
+#CLOSE REGEX
+shopt -u extglob
+```
+# Renombrar ficheros
+
+```
+rename 's/^THEMENAME/unesco/' THEMENAME.*
+rename -v Instalar 01-Instalar Instalar*
+```
+
+# Mover Ficheros a subcarpeta llamada drupal
+
+```
+mv !(drupal) drupal/
+```
+
+# Comprimir
+```
+alias compress='sudo tar -zcvf archive.tar.gz $1'
+
+-z : Compress archive using gzip program
+-c: Create archive
+-v: Verbose i.e display progress while creating archive
+-f: Archive File name
+
+```
+# Descomprimir
+```
+tar -xzvf archivo.tar.gz
+```
