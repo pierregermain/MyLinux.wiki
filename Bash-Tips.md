@@ -1,4 +1,4 @@
-# Integrar Vim con Bash
+# Escribir Scripts de Bash en Vim
 
 Seguir las instrucciones de http://vim.sourceforge.net/scripts/script.php?script_id=365
 
