@@ -47,3 +47,8 @@ alias compress='sudo tar -zcvf archive.tar.gz $1'
 ```
 tar -xzvf archivo.tar.gz
 ```
+
+# Scripts
+
+autojump
+
