@@ -81,6 +81,13 @@ sudo ln -s /run/media/pierre pierre
 ### Imágenes
  - `pinta`
 
+### Terminal
+ - `autojump`
+ - `rxvt`
+ - `ranger` y `w3m` 
+
+
+
 ### LAMP
   - Ver mis tutoriales en youtube.
 
