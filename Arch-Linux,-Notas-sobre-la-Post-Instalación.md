@@ -70,8 +70,7 @@ Esto lo que hace es que todos los usuarios que pertenecen a *wheel* puedan conec
 ### Musica
 
  - modificar /etc/fstab para montar automáticamente MUZ
- - quodlibet: instalar configuraciones con stow
- - crear link simbólico:
+ - crear link simbólico a mi música:
 
 ```
 cd /
@@ -79,6 +78,8 @@ sudo mkdir media
 cd media/
 sudo ln -s /run/media/pierre pierre
 ```
+ - quodlibet: instalar configuraciones con stow
+
 
 
 ### LAMP
