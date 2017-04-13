@@ -70,7 +70,15 @@ Esto lo que hace es que todos los usuarios que pertenecen a *wheel* puedan conec
 ### Musica
 
  - modificar /etc/fstab para montar automáticamente MUZ
- - quodlibet
+ - quodlibet: instalar configuraciones con stow
+ - crear link simbólico:
+
+```
+cd /
+sudo mkdir media
+cd media/
+udo ln -s /run/media/pierre pierre
+```
 
 
 ### LAMP
@@ -89,3 +97,4 @@ TODO's
  - TODO Realizar git pull recursivamente en muchas carpetas
  - TODO Gestión contraseñas
  - TODO Manejador de clipboard https://github.com/cdown/clipmenu/
+ - TODO autojump
