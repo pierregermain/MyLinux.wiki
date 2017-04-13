@@ -89,6 +89,8 @@ sudo ln -s /run/media/pierre pierre
 ### i3wm
  - `i3-wm`
  - modificar *.xinitrc*
+ - `conky`
+ - `dmenu-extended` del AUR
 
 
 ### LAMP
