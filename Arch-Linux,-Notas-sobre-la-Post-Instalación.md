@@ -26,7 +26,7 @@ En este Wiki apunto las tareas que he realizado en mi última instalación de Ar
  - Habilitar Wireless. Ver MAC
   - `wireless_tools` instala *iwconfig*
  - Instalar programa de Particionado
-  - `gparted`
+   - `gparted`
  - Instalar utilidades de archivado: `unzip`
 
 ### Git, Dotfiles (Arch Linux 2017.01)
