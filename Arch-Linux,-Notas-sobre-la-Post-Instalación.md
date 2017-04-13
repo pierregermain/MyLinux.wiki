@@ -86,6 +86,9 @@ sudo ln -s /run/media/pierre pierre
  - `rxvt`
  - `ranger` con las dependencias `w3m`
 
+### i3wm
+ - `i3-wm`
+ - modificar *.xinitrc*
 
 
 ### LAMP
