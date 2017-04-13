@@ -84,7 +84,7 @@ sudo ln -s /run/media/pierre pierre
 ### Terminal
  - `autojump`
  - `rxvt`
- - `ranger` con las dependencias `w3m` `catdoc`
+ - `ranger` con las dependencias `w3m`
 
 
 
