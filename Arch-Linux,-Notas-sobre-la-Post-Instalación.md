@@ -78,7 +78,8 @@ sudo ln -s /run/media/pierre pierre
 ```
  - quodlibet: instalar configuraciones con stow
 
-
+### Imágenes
+ - `pinta`
 
 ### LAMP
   - Ver mis tutoriales en youtube.
