@@ -77,7 +77,7 @@ Esto lo que hace es que todos los usuarios que pertenecen a *wheel* puedan conec
 cd /
 sudo mkdir media
 cd media/
-udo ln -s /run/media/pierre pierre
+sudo ln -s /run/media/pierre pierre
 ```
 
 
