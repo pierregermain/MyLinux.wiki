@@ -55,5 +55,10 @@ xdotool key --clearmodifiers super+Left \
 && xdotool key Up
 ```
 
+# docx
 
-
+```
+sudo apt-get install unoconv odt2txt     # installs both tools
+doc2odt test.doc                         # creates test.odt
+odt2txt test.odt                         # displays the contents in the terminal
+```
