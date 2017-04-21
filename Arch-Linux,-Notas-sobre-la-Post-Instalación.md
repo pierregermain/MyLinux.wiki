@@ -11,6 +11,7 @@ En este Wiki apunto las tareas que he realizado en mi última instalación de Ar
    - Meter en `/etc/X11/xorg.conf.d` mi configuración del Logitech Marble Mouse (`10-evdev.conf`). Más info en  [mi wiki](https://github.com/pierregermain/MyTux/wiki/Logitech-Marble-Mouse)
  - Instalar Sonido 
     - pulseaudio
+    - pulseaudio-ctl con yaourt
     - alsa-utils
     - pavucontrol
  - Para montar USB's instalar
