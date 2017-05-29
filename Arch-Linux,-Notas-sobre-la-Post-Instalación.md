@@ -84,8 +84,9 @@ sudo ln -s /run/media/pierre pierre
 
 ### Terminal
  - `autojump`
- - `rxvt`
+ - ~~`rxvt`~~ `termite`
  - `ranger` con las dependencias `w3m`
+ - `htop`
 
 ### i3wm
  - `i3-wm`
