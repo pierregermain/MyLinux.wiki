@@ -64,3 +64,7 @@ xrandr --output eDP-1 --brightness 1
 ```
 
 ~~Cuando funcionó arranque con GRUB usando `acpi_backlight=video`~~
+
+# Video
+
+EL Video brighness no funciona, pero al actualizar a la última de Linux Mint ya funciona. Eso se hace mediante upgrade, no update.
