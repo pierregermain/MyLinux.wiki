@@ -112,3 +112,5 @@ TODO's
  - TODO Gestión contraseñas
  - TODO Manejador de clipboard https://github.com/cdown/clipmenu/
  - TODO autojump
+ - TODO Encriptar USB, HD, etc. https://wiki.archlinux.org/index.php/EncFS
+
