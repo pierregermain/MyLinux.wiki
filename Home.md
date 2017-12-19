@@ -64,6 +64,10 @@ odt2txt test.odt                         # displays the contents in the terminal
 ```
 # i3wm en Mint
 
+Get
+
+https://github.com/pierregermain/MyTux/tree/ce2330dd9ffe084718d06dbcbf341ebde458741f/dotfiles/i3/.i3
+
 ```
 sudo apt-get intall i3 i3lock suckless-tools i3status dunst
 ```
