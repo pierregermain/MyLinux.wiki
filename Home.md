@@ -64,4 +64,8 @@ odt2txt test.odt                         # displays the contents in the terminal
 ```
 # i3wm en Mint
 
-sudo apt-get install i3 i3lock suckless-tools i3status dunst
+```
+sudo apt-get intall i3 i3lock suckless-tools i3status dunst
+```
+Put `i3` in processes and remove process `xfwm4`. Save Session.
+ - 
