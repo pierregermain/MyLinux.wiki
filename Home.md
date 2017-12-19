@@ -62,3 +62,6 @@ sudo apt-get install unoconv odt2txt     # installs both tools
 doc2odt test.doc                         # creates test.odt
 odt2txt test.odt                         # displays the contents in the terminal
 ```
+# i3wm en Mint
+
+sudo apt-get install i3 i3lock suckless-tools i3status dunst
