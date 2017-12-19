@@ -68,4 +68,3 @@ odt2txt test.odt                         # displays the contents in the terminal
 sudo apt-get intall i3 i3lock suckless-tools i3status dunst
 ```
 Put `i3` in processes and remove process `xfwm4`. Save Session.
- - 
