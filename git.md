@@ -105,9 +105,10 @@ git push origin my_feature_branch
 ```
 
 # Useful Git Links
+
 http://ohshitgit.com
 
-# Go Back in History
+### Go Back in History
 ```
 git reflog
 # you will see a list of every thing you've done in git, across all branches!
@@ -116,7 +117,7 @@ git reflog
 git reset HEAD@{index}
 ```
 
-# Change last commit
+### Change last commit
 
 ```
 # make your change
@@ -126,14 +127,14 @@ git commit --amend
 # now your last commit contains that change!
 ```
 
-# Change last commit message
+### Change last commit message
 
 ```
 git commit --amend
 # follow prompts to change the commit message
 ```
 
-# Undo Commit to Master and create a new branch for that
+### Undo Commit to Master and create a new branch for that
 
 ```
 # create a new branch from the current state of master
