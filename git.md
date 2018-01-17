@@ -76,6 +76,33 @@ git pull --rebase
 git checkout your-branch
 git merge master-branch --no-ff
 ```
+# Merge conflicts
+
+```
+1. Fetching upstream
+git fetch upstream
+
+2. Go to your master. Never develop here.
+git checkout master
+
+3. Bringing your master up to speed with latest upstream master
+git merge upstream/master
+
+4. Go to the branch you are developing
+git checkout my_feature_branch
+
+5. It will not be fast forward
+git merge master
+
+6. Solve the conflicts. Get a decent 3 views visual diff editor. I like Meld
+git mergetool
+
+7. Commit all the changes. Write an intelligible commit message
+git commit -m "Decent commit message"
+
+8. This will push the branch up on your repo.
+git push origin my_feature_branch
+```
 
 # Useful Git Links
 http://ohshitgit.com
