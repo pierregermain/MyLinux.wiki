@@ -144,3 +144,9 @@ git reset HEAD~ --hard
 git checkout some-new-branch-name
 # your commit lives in this branch now :)
 ```
+
+# Save user / password
+
+```
+git config credential.helper store
+```
