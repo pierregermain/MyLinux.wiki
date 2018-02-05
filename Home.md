@@ -3,7 +3,8 @@
 ## Mount by sshfs
 
 ```
-sshfs vagrant@192.168.56.106:/home/vagrant/public_html/xxxx /home/pierre/webapps/xxxx-sshfs
+sshfs vagrant@192.168.56.106:/home/vagrant/public_html/xxxx \
+/home/pierre/webapps/xxxx-sshfs
 ```
 
 ### Recent Files
