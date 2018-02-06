@@ -63,5 +63,8 @@ If not working search for a file called `config.log`
 
 # Imprescindibles
 
+Gestion de Plugins
+https://github.com/VundleVim/Vundle.vim
+
 https://github.com/tpope/vim-surround
 
