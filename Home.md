@@ -12,22 +12,11 @@ Howto config:
  1. `ssh vagrant@192.168.56.106`
  1. Put your `.ssh/id_rsa.pub` in `/home/vagrant/.ssh/authorized_keys`
 
+---
 
-### Recent Files
+# Recent Files
 
 recent:///
-
-
-
-### SSD
-   - Bajarle el SWAP si usas SSD
-
-            http://community.linuxmint.com/tutorial/view/328
-
-   - Mas Trucos SSD
-
-            http://community.linuxmint.com/tutorial/view/293
-            http://community.linuxmint.com/tutorial/view/1366
 
 ### Teclado
 
