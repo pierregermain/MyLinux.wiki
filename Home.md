@@ -1,4 +1,4 @@
-# Trucos:
+# Tipps:
 
 ## Mount by sshfs
 
@@ -7,6 +7,11 @@ sshfs vagrant@192.168.56.106:\
 /home/vagrant/public_html/xxxx \
 /home/pierre/webapps/xxxx-sshfs
 ```
+
+Howto config:
+ 1. `ssh vagrant@192.168.56.106`
+ 1. Put your `.ssh/id_rsa.pub` in `/home/vagrant/.ssh/authorized_keys`
+
 
 ### Recent Files
 
