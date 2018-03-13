@@ -1,3 +1,9 @@
+# Discard unsaved changes
+
+```
+git reset --hard
+```
+
 # Recover Git Modes
 
 ```
