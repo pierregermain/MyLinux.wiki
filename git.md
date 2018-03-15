@@ -54,7 +54,7 @@ git apply
 
     git push origin --delete tu-branch
 
-# Squash
+# Squash / Borrar commits con rebase
 Sirve para borrar commits pasados de un branch
 
 ```
