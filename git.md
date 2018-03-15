@@ -10,6 +10,31 @@ git clean -n
 git clean -f
 ```
 
+### Only Stash unsaved changes
+
+```
+# stash modified files
+git stash
+ 
+# stash modified and untracked files
+git stash -u
+ 
+# show the list of available stashes (yes, you can have multiple stashes)
+git stash list
+ 
+# apply a specific stash
+git stash apply <stash-name>
+ 
+# drop a specific stash
+git stash drop <stash-name>
+ 
+# apply and drop the last stash
+git stash pop
+ 
+# clear all stashes
+git stash clear
+```
+
 # Recover Git Modes
 
 ```
