@@ -88,6 +88,15 @@ git pull --rebase
 git checkout your-branch
 git merge master-branch --no-ff
 ```
+
+# Merge Tools
+
+ - Meld
+
+Others that I did not try: Kdiff3, Atom Merge Conflicts package, Beyond Compare, Kaleidoscope
+
+
+
 # Merge conflicts
 
 ```
