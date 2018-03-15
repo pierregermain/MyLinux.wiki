@@ -1,7 +1,13 @@
 # Discard unsaved changes
 
 ```
-git reset --hard
+# Step 1 is to show what will be deleted by using the -n option:
+
+git clean -n
+
+# Step 2: Clean Step - beware: this will delete files:
+
+git clean -f
 ```
 
 # Recover Git Modes
