@@ -196,3 +196,11 @@ git checkout some-new-branch-name
 ```
 git config credential.helper store
 ```
+
+# Parches
+
+Aplicar
+
+```
+patch -p1 < fichero.patch
+```
