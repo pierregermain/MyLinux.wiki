@@ -6,6 +6,8 @@ git tag -a v1.4 -m "my version 1.4"
 git push origin v1.4
 ```
 
+You should use releases with 3 numbers and apply them directly to master.
+
 # Discard unsaved changes
 
 ```
