@@ -1,6 +1,13 @@
 # Hotfix / Patching
 
-https://www.devroom.io/2009/10/26/how-to-create-and-apply-a-patch-with-git/
+### Create Patch
+
+```
+### Create the Patch
+git diff hotfix-branch dev-branch > hotfix.patch
+### Apply the Patch
+git apply hotfix.patch
+```
 
 # Creating releases
 
