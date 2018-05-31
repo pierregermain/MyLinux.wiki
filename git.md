@@ -1,9 +1,10 @@
 # Hotfix / Patching
 
 ```
-### Create the Patch
+# Create the Patch
 git diff hotfix-branch dev-branch > hotfix.patch
-### Apply the Patch
+
+# Apply the Patch
 git apply hotfix.patch
 ```
 
