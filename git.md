@@ -5,8 +5,8 @@
 git diff hotfix-branch dev-branch > hotfix.patch
 
 # Apply the Patch
-git-apply --stat hotfix.patch
-git-apply hotfix.patch
+git apply --stat hotfix.patch
+git apply hotfix.patch
 ```
 
 # Creating releases
