@@ -226,6 +226,6 @@ Aplicar
 patch -p1 < fichero.patch
 ```
 
-# Automatic Commit messages
+# Prepend Issue number to commit messages
 
 https://gist.github.com/jonnyparris/0a10cc63af281de23a4fd34116fed3e6
