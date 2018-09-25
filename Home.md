@@ -1,5 +1,14 @@
 # Tipps:
 
+## Linux Mint - Edit GRUB
+
+```
+cat /boot/grub/grub.cfg
+sudo vim /etc/grub.d/40_custom 
+sudo update-grub
+tail /boot/grub/grub.cfg
+```
+
 ## Mount by sshfs
 
 ```
