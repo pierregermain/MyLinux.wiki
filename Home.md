@@ -7,6 +7,9 @@ cat /boot/grub/grub.cfg
 sudo vim /etc/grub.d/40_custom 
 sudo update-grub
 tail /boot/grub/grub.cfg
+
+# To Test
+sudo grub-emu
 ```
 
 ## Mount by sshfs
