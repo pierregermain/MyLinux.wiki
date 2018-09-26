@@ -7,7 +7,7 @@ cat /boot/grub/grub.cfg
 sudo vim /etc/grub.d/40_custom 
 sudo vim /etc/default/grub
 sudo update-grub
-tail /boot/grub/grub.cfg
+tail -l 70 /boot/grub/grub.cfg
 
 # To Test
 sudo grub-emu
