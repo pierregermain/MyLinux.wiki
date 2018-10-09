@@ -1,4 +1,5 @@
 # Vagrant Up, Mount, Vagrant ssh
+Opens a new terminal with vagrant ssh, and an other one to the mounted vagrant
 ```
 #/bin/bash
 set -x
