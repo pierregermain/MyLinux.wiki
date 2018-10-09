@@ -1,4 +1,27 @@
-# Vagrant Up, Mount,vagrant ssh
+# Autohotkeys en Linux: xdotools y xclip
+
+Ejemplos
+
+## Paste y siguiente pestaña en chrome
+```
+xdotool click 1 \
+&& xdotool key --clearmodifiers ctrl+v \
+&& xdotool key --clearmodifiers key Escape \
+&& xdotool key --clearmodifiers ctrl+Tab \
+&& xdotool key --clearmodifiers super+Right
+```
+
+## Scrolldown y click
+```
+xdotool key --clearmodifiers super+Left \
+&& xdotool key End \
+&& xdotool click 1 \
+&& xdotool key --clearmodifiers super+Right \
+&& xdotool key Up
+```
+
+
+## Vagrant Up, Mount,vagrant ssh
 Opens a new terminal with vagrant ssh, and an other one to the mounted vagrant
 ```
 #/bin/bash
