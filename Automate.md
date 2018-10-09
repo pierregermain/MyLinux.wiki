@@ -1,4 +1,4 @@
-# Vagrant Up, Mount Vagrant, Vagrant ssh
+# Vagrant Up, Mount,vagrant ssh
 Opens a new terminal with vagrant ssh, and an other one to the mounted vagrant
 ```
 #/bin/bash
