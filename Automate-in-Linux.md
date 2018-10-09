@@ -1,4 +1,7 @@
-# Autohotkeys en Linux: xdotools y xclip
+Requisitos:
+
+ - xdotools
+ - xclip
 
 Ejemplos
 
