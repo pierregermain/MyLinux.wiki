@@ -5,6 +5,7 @@
 ```
 $cat /boot/grub/grub.cfg
 (...)
+
 $ cat /etc/grub.d/40_custom 
 #!/bin/sh
 exec tail -n +3 $0
@@ -20,10 +21,15 @@ menuentry 'linux mint ssd' --id linux-mint-ssd {
 	linux /boot/vmlinuz-4.8.0-53-generic root=UUID=264f71ca-8e9b-4da6-a8a3-248f4b8907ea ro quiet splash $vt_handoff
 	initrd /boot/initrd.img-4.8.0-53-generic
 }
-$ sudo vim /etc/default/grub
+
+$ sudo vim /etc/default/grub # To modify grub menu default option
 (...)
-$ sudo update-grub
+
+$ sudo update-grub # To Update Grub
+(...)
+
 $ tail -l 70 /boot/grub/grub.cfg
+(... See if it was updated ...)
 
 # To Test
 $ sudo grub-emu
