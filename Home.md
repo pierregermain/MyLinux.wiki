@@ -1,6 +1,4 @@
-# Tipps:
-
-## Linux Mint - Edit GRUB
+# Linux Mint - Edit GRUB
 
 ```
 cat /boot/grub/grub.cfg        # To see Grub Config
@@ -39,7 +37,9 @@ menuentry 'linux mint ssd' --id linux-mint-ssd {
 GRUB_DEFAULT=6
 ```
 
-## Mount by sshfs
+---
+
+# Mount by sshfs
 
 ```
 sshfs vagrant@192.168.56.106:\
