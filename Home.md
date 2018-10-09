@@ -61,40 +61,12 @@ recent:///
 
  - Configurar Teclado con Xmodmap
 
-# FreeCiv
-
-### Linux Mint
-
-```
-sudo apt-get install freeciv-client-gtk freeciv-sound freeciv-server
-```
 
 # Gimp Plugins
 
 https://github.com/auris/gimp-save-for-web  
 https://github.com/alessandrofrancesconi/gimp-plugin-bimp
 
-# Autohotkeys en Linux: xdotools y xclip
-
-Ejemplos
-
-Paste y siguiente pestaña en chrome
-```
-xdotool click 1 \
-&& xdotool key --clearmodifiers ctrl+v \
-&& xdotool key --clearmodifiers key Escape \
-&& xdotool key --clearmodifiers ctrl+Tab \
-&& xdotool key --clearmodifiers super+Right
-```
-
-Scrolldown y click
-```
-xdotool key --clearmodifiers super+Left \
-&& xdotool key End \
-&& xdotool click 1 \
-&& xdotool key --clearmodifiers super+Right \
-&& xdotool key Up
-```
 
 # docx
 
