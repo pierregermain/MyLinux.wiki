@@ -1,0 +1,16 @@
+# Vagrant Up, Mount, Vagrant ssh
+```
+#/bin/bash
+set -x
+HOUSE='/home/pierre'
+PATH_VAGRANT="$HOUSE/webapps/project-name-vagrant/"
+PWD_MOUNT='password'
+PATH_MOUNT="$HOUSE/webapps/project-name-sshfs"
+cd $PATH_VAGRANT
+vagrant halt
+sleep 2
+vagrant up
+xdotool exec xfce4-terminal && sleep 1 && xdotool type "sh $PATH_VAGRANT/mount_sbbimmo.sh;" && xdotool key Return && xdotool sleep 2 && xdotool type $PWD_MOUNT && xdotool key Return
+xdotool exec xfce4-terminal && xdotool sleep 2 && xdotool type "cd $PATH_MOUNT;git status" && xdotool key Return
+xdotool exec xfce4-terminal && sleep 1 && xdotool type "cd $PATH_VAGRANT;vagrant ssh" && xdotool key Return
+```
