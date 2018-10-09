@@ -3,14 +3,30 @@
 ## Linux Mint - Edit GRUB
 
 ```
-cat /boot/grub/grub.cfg
-sudo vim /etc/grub.d/40_custom 
-sudo vim /etc/default/grub
-sudo update-grub
-tail -l 70 /boot/grub/grub.cfg
+$cat /boot/grub/grub.cfg
+(...)
+$ cat /etc/grub.d/40_custom 
+#!/bin/sh
+exec tail -n +3 $0
+# This file provides an easy way to add custom menu entries.  Simply type the
+# menu entries you want to add after this comment.  Be careful not to change
+# the 'exec tail' line above.
+
+menuentry 'linux mint ssd' --id linux-mint-ssd {
+	insmod part_gpt
+	insmod ext2
+	set root='hd0,gpt5'
+	search --no-floppy --fs-uuid --set=root 264f71ca-8e9b-4da6-a8a3-248f4b8907ea
+	linux /boot/vmlinuz-4.8.0-53-generic root=UUID=264f71ca-8e9b-4da6-a8a3-248f4b8907ea ro quiet splash $vt_handoff
+	initrd /boot/initrd.img-4.8.0-53-generic
+}
+$ sudo vim /etc/default/grub
+(...)
+$ sudo update-grub
+$ tail -l 70 /boot/grub/grub.cfg
 
 # To Test
-sudo grub-emu
+$ sudo grub-emu
 ```
 
 ## Mount by sshfs
