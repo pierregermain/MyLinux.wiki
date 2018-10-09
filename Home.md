@@ -32,7 +32,7 @@ $ tail -n 50 /boot/grub/grub.cfg
 (... See if it was updated ...)
 
 # To Test
-$ sudo grub-emu
+$ sudo grub-emu # To exit press c on the father's window
 ```
 
 ## Mount by sshfs
