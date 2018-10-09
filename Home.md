@@ -3,10 +3,19 @@
 ## Linux Mint - Edit GRUB
 
 ```
-$cat /boot/grub/grub.cfg
-(...)
+cat /boot/grub/grub.cfg        # To see Grub Config
+cat /etc/grub.d/40_custom      # To see Custom Grub Entry
+vim /etc/default/grub          # To modify grub menu default option
+sudo update-grub               # To Update Grub
+tail -n 50 /boot/grub/grub.cfg # See if Grub was updated
 
-$ cat /etc/grub.d/40_custom 
+# To Test
+$ sudo grub-emu # To exit press c on the father's window
+```
+
+### Grub Custom Menu Entry
+
+```
 #!/bin/sh
 exec tail -n +3 $0
 # This file provides an easy way to add custom menu entries.  Simply type the
@@ -22,17 +31,12 @@ menuentry 'linux mint ssd' --id linux-mint-ssd {
 	initrd /boot/initrd.img-4.8.0-53-generic
 }
 
-$ sudo vim /etc/default/grub # To modify grub menu default option
-(...)
+```
 
-$ sudo update-grub # To Update Grub
-(...)
+### Grub Custom Menu Config
 
-$ tail -n 50 /boot/grub/grub.cfg
-(... See if it was updated ...)
-
-# To Test
-$ sudo grub-emu # To exit press c on the father's window
+```
+GRUB_DEFAULT=6
 ```
 
 ## Mount by sshfs
