@@ -28,7 +28,7 @@ $ sudo vim /etc/default/grub # To modify grub menu default option
 $ sudo update-grub # To Update Grub
 (...)
 
-$ tail -l 70 /boot/grub/grub.cfg
+$ tail -n 50 /boot/grub/grub.cfg
 (... See if it was updated ...)
 
 # To Test
