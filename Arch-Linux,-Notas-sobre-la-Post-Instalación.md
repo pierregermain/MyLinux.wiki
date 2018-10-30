@@ -98,9 +98,13 @@ sudo ln -s /run/media/pierre pierre
 ### LAMP
   - Ver mis tutoriales en youtube.
 
+### 2018.10
+
+ - Instalar `gimp`
 
 TODO's
-
+ - Visualizador de imagenes desde el SO
+ - thunar mejorado
  - TODO Firewall Gufw
  - TODO Editar videos http://www.openshotvideo.com/
  - TODO Ficheros importantes encriptados, particion encriptada
