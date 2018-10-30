@@ -103,6 +103,7 @@ sudo ln -s /run/media/pierre pierre
  - Instalar `gimp`
 
 TODO's
+ - unzip GUI
  - Visualizador de imagenes desde el SO
  - thunar mejorado
  - TODO Firewall Gufw
