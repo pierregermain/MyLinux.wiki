@@ -25,8 +25,8 @@ shopt -u extglob
 # Renombrar ficheros
 
 ```
-rename 's/^THEMENAME/unesco/' THEMENAME.*
-rename -v Instalar 01-Instalar Instalar*
+rename --verbose --no-act 's/^THEMENAME/unesco/' THEMENAME.*
+rename --verbose --no-act Instalar 01-Instalar Instalar*
 ```
 
 # Mover Ficheros a subcarpeta llamada drupal
