@@ -56,6 +56,7 @@ autojump
 
 # Search in Files
 
+Use [ack](https://beyondgrep.com/why-ack/)
 ```
 ack --ignore-dir=css seachString *
 ```
