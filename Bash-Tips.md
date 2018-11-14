@@ -54,3 +54,9 @@ tar -xzvf archivo.tar.gz
 
 autojump
 
+# Search in Files
+
+```
+ack searchString *
+```
+
