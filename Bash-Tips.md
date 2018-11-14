@@ -57,6 +57,6 @@ autojump
 # Search in Files
 
 ```
-ack --nogroup searchString *
+ack --column --ignore-dir=css seachString *
 ```
 
