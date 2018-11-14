@@ -57,6 +57,6 @@ autojump
 # Search in Files
 
 ```
-ack searchString *
+ack --nogroup searchString *
 ```
 
