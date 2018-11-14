@@ -1,3 +1,7 @@
+# Tipps
+
+https://github.com/shinokada/vimnotes/wiki
+
 # Realizar una chuleta para vim
 
 ### vimrc
