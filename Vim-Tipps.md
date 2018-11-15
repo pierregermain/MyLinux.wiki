@@ -1,7 +1,7 @@
 # Tipps
 
-[Vimnotes](https://github.com/shinokada/vimnotes/wiki)
-[La chuleta](https://github.com/pierregermain/MyTux/blob/master/dotfiles/vim/.vim/chuleta.md)
+- [Vimnotes](https://github.com/shinokada/vimnotes/wiki)  
+- [La chuleta](https://github.com/pierregermain/MyTux/blob/master/dotfiles/vim/.vim/chuleta.md)
 
 # Realizar una chuleta para vim
 
