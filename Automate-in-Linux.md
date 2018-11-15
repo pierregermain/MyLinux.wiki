@@ -13,6 +13,10 @@ xdotool click 1 \
 && xdotool key --clearmodifiers ctrl+Tab \
 && xdotool key --clearmodifiers super+Right
 ```
+## Click y siguiente pestaña
+```
+while true; do sleep 1; xdotool key click 1; sleep 1; xdotool key --clearmodifiers ctrl+Tab; done
+```
 
 ## Scrolldown y click
 ```
