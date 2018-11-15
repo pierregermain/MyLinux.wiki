@@ -1,6 +1,6 @@
 # Tipps
 
-https://github.com/shinokada/vimnotes/wiki
+[Vimnotes](https://github.com/shinokada/vimnotes/wiki)
 
 # Realizar una chuleta para vim
 
