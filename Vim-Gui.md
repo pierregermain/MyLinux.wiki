@@ -6,15 +6,17 @@
 This installs Vim 8.0 on
 Linux Mint 17 (Ubuntu 14.04)
 Linux Mint 18 (Ubuntu 16.04)
+Opensuse Leap 15
 ```
 ##### Download Vim
 ```
 git clone https://github.com/vim/vim.git
 
+# Dependencies (Ubuntu)
 sudo apt-get install libncurses5-dev libgnome2-dev libgnomeui-dev \
   libgtk2.0-dev libatk1.0-dev libbonoboui2-dev \
   libcairo2-dev libx11-dev libxpm-dev libxt-dev
-
+# Dependencies (Suse) are similar in name
 ```
 
 ##### If you want *lua support*
