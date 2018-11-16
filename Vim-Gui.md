@@ -44,7 +44,9 @@ cd src
 make distclean
 
 ###### With Python Support
-./configure --with-features=huge --enable-gui=auto --enable-pythoninterp
+./configure --with-features=huge --enable-gui=auto \
+ --enable-pythoninterp=yes \
+ --with-python-config-dir=/usr/lib64/python2.7/config
 
 ###### With Lua Support
 ./configure --with-feature=huge --enable-gui=auto --enable-luainterp=yes --with-lua-prefix=/usr/include/lua5.1
