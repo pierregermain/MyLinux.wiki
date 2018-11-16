@@ -3,6 +3,14 @@
 - [Vimnotes](https://github.com/shinokada/vimnotes/wiki)  
 - [La chuleta](https://github.com/pierregermain/MyTux/blob/master/dotfiles/vim/.vim/chuleta.md)
 
+# Debugging
+
+https://mutelight.org/minimal-guide-to-debugging-php-with-xdebug-and-vim
+
+ - F2 step into
+ - F3 step over
+ - F12 inspect the property under your cursor.
+
 # Realizar una chuleta para vim
 
 ### vimrc
