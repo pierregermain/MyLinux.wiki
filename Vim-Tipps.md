@@ -9,6 +9,8 @@ https://mutelight.org/minimal-guide-to-debugging-php-with-xdebug-and-vim
 
  - F2 step into
  - F3 step over
+ - F5 Run
+ - :Bp toggle breakpoint
  - F12 inspect the property under your cursor.
 
 # Realizar una chuleta para vim
