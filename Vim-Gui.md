@@ -18,6 +18,11 @@ sudo apt-get install libncurses5-dev libgnome2-dev libgnomeui-dev \
   libcairo2-dev libx11-dev libxpm-dev libxt-dev
 # Dependencies (Suse) are similar in name
 ```
+##### If you want *python* support
+
+```
+sudo apt-get install python-dev
+```
 
 ##### If you want *lua support*
 
