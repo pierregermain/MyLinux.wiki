@@ -57,8 +57,8 @@ sudo make install
 
 ```
 vim --version
-vim --version|grep lua
 vim --version|grep python
+vim --version|grep lua
 ```
 
 
