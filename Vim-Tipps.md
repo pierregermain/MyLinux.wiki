@@ -9,8 +9,12 @@ https://mutelight.org/minimal-guide-to-debugging-php-with-xdebug-and-vim
 
  - F2 step into
  - F3 step over
- - F5 Run
- - :Bp toggle breakpoint
+ - F4 step out
+ - F5 Run to next brekpoint
+ - F6 Stop and Close
+ - F7 Detach (run the program without debugging)
+ - F9 Run to cursor
+ - F10 Set Breakpoint (if using xfce4-terminal disable F1 and F10 from the Preferences)
  - F12 inspect the property under your cursor.
 
 # Realizar una chuleta para vim
