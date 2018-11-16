@@ -3,7 +3,7 @@
 - [Vimnotes](https://github.com/shinokada/vimnotes/wiki)  
 - [La chuleta](https://github.com/pierregermain/MyTux/blob/master/dotfiles/vim/.vim/chuleta.md)
 
-# Debugging
+# Debugging with VDebug
 
 https://mutelight.org/minimal-guide-to-debugging-php-with-xdebug-and-vim
 
