@@ -71,5 +71,5 @@ If not working search for a file called `config.log`
 # Must Have Plugins
 
 - Plugins Manager [Vundle](https://github.com/VundleVim/Vundle.vim)
-- [tpope vim-surround](https://github.com/tpope/vim-surround)
+- tpope's [vim-surround](https://github.com/tpope/vim-surround)
 
