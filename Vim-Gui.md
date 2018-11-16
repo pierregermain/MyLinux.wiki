@@ -18,12 +18,17 @@ sudo apt-get install libncurses5-dev libgnome2-dev libgnomeui-dev \
   libcairo2-dev libx11-dev libxpm-dev libxt-dev
 # Dependencies (Suse) are similar in name
 ```
+
+##### If you want *python2* support
+
+```
+sudo apt-get install python-dev
+```
 ##### If you want *python3* support
 
 ```
 sudo apt-get install python3-dev
 ```
-
 ##### If you want *lua support*
 
 1 - Download
@@ -48,10 +53,14 @@ cd vim
 cd src
 make distclean
 
-###### With Python Support
+###### With Python2 Support
 ./configure --with-features=huge --enable-gui=auto \
  --enable-pythoninterp=yes \
  --with-python-config-dir=/usr/lib64/python2.7/config
+
+###### With Python3 Support
+./configure --with-features=huge --enable-gui=auto \
+ --enable-pythoninterp(...)
 
 ###### With Lua Support
 ./configure --with-feature=huge --enable-gui=auto \
