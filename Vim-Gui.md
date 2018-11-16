@@ -43,8 +43,8 @@ cd vim
 cd src
 make distclean
 
-###### Without Lua Support
-./configure --with-features=huge --enable-gui=auto
+###### With Python Support
+./configure --with-features=huge --enable-gui=auto --enable-pythoninterp
 
 ###### With Lua Support
 ./configure --with-feature=huge --enable-gui=auto --enable-luainterp=yes --with-lua-prefix=/usr/include/lua5.1
