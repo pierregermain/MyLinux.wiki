@@ -68,8 +68,8 @@ vim --version|grep lua
 
 If not working search for a file called `config.log`
 
-# Imprescindibles
+# Must Have Plugins
 
-- Gestión de Plugins con [Vundle](https://github.com/VundleVim/Vundle.vim)
+- Plugins Manager [Vundle](https://github.com/VundleVim/Vundle.vim)
 - [tpope vim-surround](https://github.com/tpope/vim-surround)
 
