@@ -1,6 +1,6 @@
 # Vim Gui
 
-# Tested on:
+## Tested on:
 
 ```
 This installs Vim 8.0 on
@@ -8,10 +8,15 @@ Linux Mint 17 (Ubuntu 14.04)
 Linux Mint 18 (Ubuntu 16.04)
 Opensuse Leap 15
 ```
-##### Download Vim
+## Download Vim
+
 ```
 git clone https://github.com/vim/vim.git
+```
 
+## Get Core Dependencies
+
+```
 # Dependencies (Ubuntu)
 sudo apt-get install libncurses5-dev libgnome2-dev libgnomeui-dev \
   libgtk2.0-dev libatk1.0-dev libbonoboui2-dev \
@@ -59,8 +64,7 @@ make distclean
  --with-python-config-dir=/usr/lib64/python2.7/config
 
 ###### With Python3 Support
-./configure --with-features=huge --enable-gui=auto \
- --enable-pythoninterp(...)
+./configure --with-features=huge --enable-gui=auto --enable-python3interp
 
 ###### With Lua Support
 ./configure --with-feature=huge --enable-gui=auto \
