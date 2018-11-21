@@ -101,6 +101,8 @@ sudo ln -s /run/media/pierre pierre
 ### 2018.10
 
  - Instalar `gimp`
+ - Instalar `fish`
+ - Instalar `nvim`
 
 TODO's
  - unzip GUI
@@ -116,7 +118,7 @@ TODO's
  - TODO Realizar git pull recursivamente en muchas carpetas
  - TODO Gestión contraseñas
  - TODO Manejador de clipboard https://github.com/cdown/clipmenu/
- - TODO autojump
+ - ~~TODO autojump~~ (con fish ya no hace falta)
  - TODO Encriptar USB, HD, etc. 
      https://wiki.archlinux.org/index.php/EncFS
      https://wiki.archlinux.org/index.php/Disk_encryption#Comparison_table
