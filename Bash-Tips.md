@@ -37,6 +37,10 @@ rename --verbose --no-act Instalar 01-Instalar Instalar*
 # En otros sistemas se hace así
 rename --verbose old new old*
 
+# Para hacerlo recursivamente
+shopt -s globstar
+rename --verbose old new **
+
 ```
 
 # Mover Ficheros a subcarpeta llamada drupal
