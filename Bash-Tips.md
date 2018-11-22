@@ -61,3 +61,13 @@ Use [ack](https://beyondgrep.com/why-ack/)
 ack --ignore-dir=css seachString *
 ```
 
+# Replace in Files with Ack
+```
+# See content to be changed
+ack 'old'
+# List the files that will be changed
+ack -l 'old'
+# Replace command
+ack -l 'old' | xargs perl -pi -E 's/old/new/g'
+```
+
