@@ -54,6 +54,10 @@ tar -xzvf archivo.tar.gz
 
 autojump
 
+# Find Files
+```
+find . -name '*old*'
+```
 # Search in Files
 
 Use [ack](https://beyondgrep.com/why-ack/)
