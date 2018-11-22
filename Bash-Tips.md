@@ -1,4 +1,4 @@
-# Scripting Syntax in Vim
+# Scripting Bash in Vim
 
 Seguir las instrucciones de 
 http://vim.sourceforge.net/scripts/script.php?script_id=365
