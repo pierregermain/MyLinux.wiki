@@ -31,7 +31,7 @@ find . -name '*old*'
 # Renombrar ficheros
 
 ```
-rename --verbose --no-act 's/^THEMENAME/unesco/' THEMENAME.*
+rename --verbose --no-act 's/^old/new/' old.*
 rename --verbose --no-act Instalar 01-Instalar Instalar*
 ```
 
