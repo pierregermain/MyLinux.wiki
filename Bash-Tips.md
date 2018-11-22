@@ -33,6 +33,10 @@ find . -name '*old*'
 ```
 rename --verbose --no-act 's/^old/new/' old.*
 rename --verbose --no-act Instalar 01-Instalar Instalar*
+
+# En otros sistemas se hace así
+rename --verbose old new old*
+
 ```
 
 # Mover Ficheros a subcarpeta llamada drupal
