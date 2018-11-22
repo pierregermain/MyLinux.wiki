@@ -22,6 +22,12 @@ sudo rm !(upload*)
 #CLOSE REGEX
 shopt -u extglob
 ```
+
+# Find Files
+```
+find . -name '*old*'
+```
+
 # Renombrar ficheros
 
 ```
@@ -54,10 +60,6 @@ tar -xzvf archivo.tar.gz
 
 autojump
 
-# Find Files
-```
-find . -name '*old*'
-```
 # Search in Files
 
 Use [ack](https://beyondgrep.com/why-ack/)
