@@ -1,30 +1,36 @@
-# Hardware Usado
+# Vmware on Windows
+
+If errors installing execute the installar with cmd.exe with the `/?` option at the end to see options how to install the package.
+
+# Linux Mint 18.1, Notas sobre instalación dual boot con windows
+
+## Hardware Usado
 
 ```
 HP Zbook bla bla bla
 ```
 
 
-# Creación del USB
+## Creación del USB
 
 Preferentemente desde Linux Mint con `Usb Image Writer`. SIno busca en la wiki de Linux Mint uso de `dd`
 
-# Particionado
+## Particionado
 
 Hacer shrink desde windows. Crear dos particiones pero no formatearlas
 
-# Instalación
+## Instalación
 
-## Boot
+### Boot
 Arrancar el sistema, presionar a saco (Esc o F12)
 Usar UEFI
 
-## Instalación
+### Instalación
 
 Instalar, una partición para root, otra para home
 No hace falta swap en nuevas computadoras
 
-# Windows ya no esta, no sale en grub !!!
+## Windows ya no esta, no sale en grub !!!
 
 NTA, haz esto:
 
@@ -41,9 +47,9 @@ sudo update-grub
 
 y ya debe mostrarse Windows en Grub :)
 
-# Display
+## Display
 
-### Estado
+#### Estado
 ```
 inxi -Fx
 sudo systemctl status systemd-backlight@backlight:acpi_video0.service
@@ -51,7 +57,7 @@ sudo systemctl status systemd-backlight@backlight:acpi_video0.service
 
 ```
 
-### Cambio de Brightness
+#### Cambio de Brightness
 
 Esto me funciona:
 
@@ -65,6 +71,6 @@ xrandr --output eDP-1 --brightness 1
 
 ~~Cuando funcionó arranque con GRUB usando `acpi_backlight=video`~~
 
-# Video
+## Video
 
 EL Video brighness no funciona, pero al actualizar a la última de Linux Mint ya funciona. Eso se hace mediante upgrade, no update.
