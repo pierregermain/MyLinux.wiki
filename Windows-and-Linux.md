@@ -1,6 +1,8 @@
-# Vmware on Windows
+# Virtualbox Alt - Tab
 
-If errors installing execute the installar with cmd.exe with the `/?` option at the end to see options how to install the package.
+If you are in your VM, and want to Alt-Tab in your Host OS you must:
+ - Press and release Host Key (Right Ctr)
+ - Press Alt-Tab
 
 # Linux Mint 18.1, Notas sobre instalación dual boot con windows
 
