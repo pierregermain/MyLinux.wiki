@@ -1,3 +1,7 @@
+# About Commits
+
+https://chris.beams.io/posts/git-commit/
+
 # Hotfix / Patching
 
 ```
