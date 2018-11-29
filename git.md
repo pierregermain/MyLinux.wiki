@@ -25,7 +25,9 @@
     Release version 1.0.0
     ```
     * A properly formed Git commit subject line should always be able to complete the following sentence:
-    `If applied, this commit will <your-commit-message>`
+    ```
+    If applied, this commit will <your-commit-message>
+    ```
 6. Wrap the body at 72 characters
 7. Use the body to explain what and why vs. how
 
