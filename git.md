@@ -7,7 +7,7 @@
      $ git config --global commit.template ~/.gitmessage.txt
      $ git commit
      ```
-2. Limit the subject line to 50 characters
+2. Limit the **subject** line to 50 characters
     * consider 72 the hard limit
 3. Capitalize the subject line
 4. Do not end the subject line with a period
@@ -28,7 +28,7 @@
     ```
     If applied, this commit will <your-commit-message>
     ```
-6. Wrap the body at 72 characters
+6. Wrap the **body** at 72 characters. Configure Vim: `:set colorcolumn=72`
 7. Use the body to explain what and why vs. how
 
 Example:
