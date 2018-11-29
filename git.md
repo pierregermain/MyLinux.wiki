@@ -30,6 +30,9 @@
     ```
 6. Wrap the **body** at 72 characters. Configure Vim: `:set colorcolumn=72`
 7. Use the body to explain what and why vs. how
+    * In most cases, you can leave out details about how a change has been made. Code is generally self-explanatory in this regard (and if the code is so complex that it needs to be explained in prose, that’s what source comments are for).
+    * Just focus on making clear the reasons why you made the change in the first place—the way things worked before the change (and what was wrong with that), the way they work now, and why you decided to solve it the way you did.
+    [Example](https://github.com/bitcoin/bitcoin/commit/eb0b56b19017ab5c16c745e6da39c53126924ed6)
 
 Example:
 ```
