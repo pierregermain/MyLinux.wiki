@@ -1,8 +1,12 @@
 # The seven rules of a [great Git commit message](https://chris.beams.io/posts/git-commit/)
 
 1. Separate subject from body with a blank line
-   * Sometimes a single line is fine
+   * Sometimes a single line is fine: `git commit -m 'git message'`
    * If you need a body [configure](https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration) your git client.
+     ```
+     $ git config --global commit.template ~/.gitmessage.txt
+     $ git commit
+     ```
 2. Limit the subject line to 50 characters
 3. Capitalize the subject line
 4. Do not end the subject line with a period
