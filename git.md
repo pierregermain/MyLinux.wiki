@@ -8,6 +8,7 @@
      $ git commit
      ```
 2. Limit the subject line to 50 characters
+    * consider 72 the hard limit
 3. Capitalize the subject line
 4. Do not end the subject line with a period
 5. Use the imperative mood in the subject line
