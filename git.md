@@ -11,7 +11,7 @@
     * consider 72 the hard limit
 3. Capitalize the subject line
 4. Do not end the subject line with a period
-5. Use the imperative mood in the subject line
+5. Use the imperative mood in the **subject** line
     * It's like giving an order to git.
     ```
     Clean your desk
