@@ -14,9 +14,15 @@
 5. Use the imperative mood in the subject line
     * It's like giving an order to git.
     ```
-    Clean your desk.
-    Take out the trash.
-    Close the door.
+    Clean your desk
+    Take out the trash
+    Close the door
+    ```
+    ```
+    Refactor subsystem X for readability
+    Update getting started documentation
+    Remove deprecated methods
+    Release version 1.0.0
     ```
 6. Wrap the body at 72 characters
 7. Use the body to explain what and why vs. how
