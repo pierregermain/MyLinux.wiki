@@ -65,6 +65,10 @@ See also: #456, #789
     * Just focus on making clear the reasons why you made the change in the first place—the way things worked before the change (and what was wrong with that), the way they work now, and why you decided to solve it the way you did.
     * [Example](https://github.com/bitcoin/bitcoin/commit/eb0b56b19017ab5c16c745e6da39c53126924ed6)
 
+# Git-Flow Workflow
+
+https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+
 # Hotfix / Patching
 
 ```
