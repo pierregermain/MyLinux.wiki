@@ -69,6 +69,16 @@ See also: #456, #789
 
 https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
 
+# Undo Delete
+
+If you have deleted files but not commited them and want to recover them just do
+
+```
+git checkout -f
+```
+
+Just keep in mind that **this will also delete files** that have not been commited!!!
+
 # Hotfix / Patching
 
 ```
