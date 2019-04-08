@@ -18,6 +18,11 @@ xdotool click 1 \
 while true; do sleep 1; xdotool key click 1; sleep 1; xdotool key --clearmodifiers ctrl+Tab; done
 ```
 
+## Mouse Move Relative
+```
+while true; do sleep 1; xdotool mousemove_relative 50 50 ;sleep 1; xdotool mousemove_relative -- -50 -50; done 
+```
+
 ## Scrolldown y click
 ```
 xdotool key --clearmodifiers super+Left \
