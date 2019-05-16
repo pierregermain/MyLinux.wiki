@@ -215,6 +215,13 @@ git pull --rebase
 git checkout your-branch
 git merge master-branch --no-ff
 ```
+o mas rápidamente usando 
+
+```
+# asegurarse estar en tu "your-branch"
+git pull origin develop --rebase
+```
+
 
 # Merge Tools
 
