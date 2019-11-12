@@ -65,6 +65,18 @@ See also: #456, #789
     * Just focus on making clear the reasons why you made the change in the first place—the way things worked before the change (and what was wrong with that), the way they work now, and why you decided to solve it the way you did.
     * [Example](https://github.com/bitcoin/bitcoin/commit/eb0b56b19017ab5c16c745e6da39c53126924ed6)
 
+# Git cherry-pick aka Apply one commit from branch A to master
+
+https://frontendlabs.io/3084--aplicar-un-commit-otra-rama-con-git-cherry-pick
+
+```
+git checkout A
+git log --pretty=oneline # Get the hash of the commit you need
+git checkout master
+git cherry-pick your-hash-from-branch-a
+```
+
+
 # Git-Flow Workflow
 
 https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
