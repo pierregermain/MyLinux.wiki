@@ -67,8 +67,8 @@ See also: #456, #789
 
 # Useful Git Links
 
-http://ohshitgit.com
-https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/
+ - http://ohshitgit.com
+ - https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/
 
 # Git cherry-pick aka Apply one commit from branch A to master
 
