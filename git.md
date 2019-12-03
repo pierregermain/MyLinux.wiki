@@ -65,6 +65,11 @@ See also: #456, #789
     * Just focus on making clear the reasons why you made the change in the first place—the way things worked before the change (and what was wrong with that), the way they work now, and why you decided to solve it the way you did.
     * [Example](https://github.com/bitcoin/bitcoin/commit/eb0b56b19017ab5c16c745e6da39c53126924ed6)
 
+# Useful Git Links
+
+http://ohshitgit.com
+https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/
+
 # Git cherry-pick aka Apply one commit from branch A to master
 
 https://frontendlabs.io/3084--aplicar-un-commit-otra-rama-con-git-cherry-pick
@@ -90,6 +95,10 @@ Now you can use:
 git lg
 git lg1
 ```
+
+# Anti git commit
+
+`git revert <your-sha>`
 
 # Git-Flow Workflow
 
@@ -284,10 +293,6 @@ git commit -m "Decent commit message"
 8. This will push the branch up on your repo.
 git push origin my_feature_branch
 ```
-
-# Useful Git Links
-
-http://ohshitgit.com
 
 ### Go Back in History
 ```
