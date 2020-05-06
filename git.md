@@ -77,7 +77,12 @@ See also: #456, #789
 ```
 git checkout master
 git reset --hard origin/master
+git status
 ```
+
+If you have untracked files to be removed use git clean:
+https://koukia.ca/how-to-remove-local-untracked-files-from-the-current-git-branch-571c6ce9b6b1
+
 # Git cherry-pick aka Apply one commit from branch A to master
 
 https://frontendlabs.io/3084--aplicar-un-commit-otra-rama-con-git-cherry-pick
