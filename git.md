@@ -70,6 +70,14 @@ See also: #456, #789
  - http://ohshitgit.com
  - https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/
 
+---
+
+# Git checkout fresh copy from master
+
+```
+git checkout master
+git reset --hard origin/master
+```
 # Git cherry-pick aka Apply one commit from branch A to master
 
 https://frontendlabs.io/3084--aplicar-un-commit-otra-rama-con-git-cherry-pick
