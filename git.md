@@ -1,3 +1,32 @@
+- [The seven rules of a great Git commit message](#the-seven-rules-of-a-great-git-commit-message)
+- [Useful Git Links](#useful-git-links)
+- [Git checkout fresh copy from master](#git-checkout-fresh-copy-from-master)
+- [Git cherry-pick aka Apply one commit from branch A to master](#git-cherry-pick-aka-apply-one-commit-from-branch-a-to-master)
+- [Pretty Git Log](#pretty-git-log)
+- [Anti git commit](#anti-git-commit)
+- [Git-Flow Workflow](#git-flow-workflow)
+- [Undo Delete](#undo-delete)
+- [Hotfix / Patching](#hotfix--patching)
+- [Creating releases](#creating-releases)
+- [Discard unsaved changes](#discard-unsaved-changes)
+	- [Only Stash unsaved changes](#only-stash-unsaved-changes)
+- [Recover Git Modes](#recover-git-modes)
+- [Creación de Branch](#creación-de-branch)
+- [Borrado de Branch](#borrado-de-branch)
+- [Squash / Borrar commits con rebase](#squash--borrar-commits-con-rebase)
+- [Búsqueda de commits](#búsqueda-de-commits)
+- [Merge](#merge)
+- [Merge Tools](#merge-tools)
+- [Merge conflicts](#merge-conflicts)
+	- [Go Back in History](#go-back-in-history)
+	- [Change last commit](#change-last-commit)
+	- [Change last commit message](#change-last-commit-message)
+	- [Undo Commit to Master and create a new branch for that](#undo-commit-to-master-and-create-a-new-branch-for-that)
+- [Save user / password](#save-user--password)
+- [Parches](#parches)
+- [Prepend Issue number to commit messages](#prepend-issue-number-to-commit-messages)
+- [Undo public commit](#undo-public-commit)
+
 # The seven rules of a [great Git commit message](https://chris.beams.io/posts/git-commit/)
 
 Example:
@@ -361,3 +390,67 @@ patch -p1 < fichero.patch
 # Prepend Issue number to commit messages
 
 https://gist.github.com/jonnyparris/0a10cc63af281de23a4fd34116fed3e6
+
+# Undo public commit
+
+```
+     git log
+```
+
+que nos muestra los siguientes commits
+
+```
+commit a49000 (commit privado)
+commit 691000 (commit privado)
+commit 33b000 (commit publico malo)
+commit ce1000 (commit de merge bueno)
+commit d33000 (commit bueno)
+```
+
+Hacemos un nuevo branch por si las moscas
+
+```
+   git checkout -b failcommit
+   git branch
+   git log
+```
+
+Miramos los últimos commit
+
+```
+   git show 
+   git show HEAD~
+   git show HEAD~1
+   git show HEAD~2
+   git show HEAD~1
+   git log
+```
+
+Vamos reseteando lentamente
+
+```
+   git reset --hard 691000
+   git log
+   git reset --hard 33b000
+   git log
+   git revert -m ce1000 (se hace con -m al ser un merge)
+   git revert HEAD~0
+   git log
+```
+
+Bajamos el commit bueno
+
+```
+   git checkout ce1000
+   git branch
+   git checkout failcommit 
+   git checkout master 
+   git status
+   git reset --hard 33b000
+   git log
+   git revert HEAD~0
+   git log
+   git branch
+   git pull origin master 
+   git push origin master 
+```
