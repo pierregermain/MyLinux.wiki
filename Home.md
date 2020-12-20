@@ -1,8 +1,11 @@
 # Backup Ely's Dell
 ```
+#Home
 sudo rsync -aAXv --dry-run --delete /home/ /media/ely/home_backup
+#USB Ely (OJO)
 sudo rsync -aAXv --dry-run --delete /media/pierre/ely_backup /media/pierre/ely
-sudo rsync -aAXvS --dry-run --delete --exclude=/dev/* --exclude=/proc/* --exclude=/sys/* --exclude=/tmp/* --exclude=/home/* --exclude=/run/* --exclude=/mnt/* --exclude=/media/* --exclude=/cdrom/* --exclude=/lost+found / /media/ely/linux_backup
+#Linux
+sudo rsync -aAXvS --dry-run --delete --exclude=/dev/* --exclude=/proc/* --exclude=/sys/* --exclude=/tmp/* --exclude=/home/* --exclude=/run/* --exclude=/mnt/* --exclude=/media/* --exclude=/cdrom/* --exclude=/swapfile --exclude=/lost+found / /media/ely/linux_backup
 ```
 
 # Linux Mint - My fstab
