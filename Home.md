@@ -11,30 +11,21 @@ sudo rsync -aAXvS --dry-run --delete --exclude=/dev/* --exclude=/proc/* --exclud
 # Linux Mint - My fstab
 
 ```
-pierre@pierremint ~ $ cat /etc/fstab 
 # /etc/fstab: static file system information.
 #
-# Use 'blkid' to print the universally unique identifier for a
-# device; this may be used with UUID= as a more robust way to name devices
-# that works even if disks are added and removed. See fstab(5).
+# Use 'blkid' to print the UUID's
 #
 # <file system> <mount point>   <type>  <options>       <dump>  <pass>
 # ROOT / was on /dev/sda1 during installation
-UUID=69f76b98-7a93-4c86-8d47-08a5bdbd4f67 /               ext4    noatime,errors=remount-ro 0       1
-#UUID=d42b6d3d-fd43-424a-96dd-df45135053ab /               ext4    noatime,errors=remount-ro 0       1
-# SWAP was on /dev/sda5 during installation
-#UUID=cc4d1979-d76e-46b9-967f-86f34c2fa32d none            swap    sw              0       0
-#HOME with DATA
-UUID=aec41bbb-337e-4787-bb3d-d9ff3da9967c /home            ext4    defaults              0       2
-#UUID=3bdc9155-d496-4108-bf7b-47041b8aaf17 /home            ext4    defaults              0       2
-# VAR (must be on the same disk as root)
-#UUID=xxxx /var            ext4    defaults              2       2
-# DATA Unused
-#UUID=af638de6-853f-4634-aaea-edbabbfe0630 /media/pierre/DATA            ext4    defaults              0       2
-#UUID=644e4c9a-c5a6-46ec-8967-bcc07840b0d0 /media/pierre/DATA            ext4    defaults              0       2
-# MUZ
-UUID=d515f9b0-834d-4399-a192-47b91cff0fbf /media/pierre/MUZ            ext4    defaults              0       2
 
+# LINUX
+UUID=69f76b98-7a93-4c86-8d47-08a5bdbd4f67 /               ext4    noatime,errors=remount-ro 0       1
+
+# HOME
+UUID=aec41bbb-337e-4787-bb3d-d9ff3da9967c /home            ext4    defaults              0       2
+
+# MUZ
+UUID=97c4c015-24cb-437b-a16e-eb5f5986b662 /media/pierre/MUZ            ext4    defaults              0       2
 ```
 
 # Linux Mint - Edit GRUB
