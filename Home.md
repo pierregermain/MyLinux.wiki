@@ -115,3 +115,7 @@ i3-dependencies.sh
 sudo apt-get intall i3 i3lock suckless-tools i3status dunst
 ```
 Put `i3` in processes and remove process `xfwm4`. Save Session.
+
+# Share mouse and keyboard between computers
+
+https://github.com/debauchee/barrier
