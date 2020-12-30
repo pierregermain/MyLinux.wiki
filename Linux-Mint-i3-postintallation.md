@@ -1,3 +1,7 @@
+delete
+ - /tmp
+ - ~/.cache
+
 must have:
 
  - clipit
