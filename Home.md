@@ -1,3 +1,9 @@
+# The Tiling Window Manager Pitfall
+
+A must read!
+
+http://xahlee.info/linux/why_tiling_window_manager_sucks.html
+
 # Backup Ely's Dell
 ```
 # Home
