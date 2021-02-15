@@ -13,6 +13,14 @@ sudo rsync -aAXv --dry-run --delete /home/ /media/ely/ely_home_backup
 sudo rsync -aAXvS --dry-run --delete --exclude=/dev/* --exclude=/proc/* --exclude=/sys/* --exclude=/tmp/* --exclude=/home/* --exclude=/run/* --exclude=/mnt/* --exclude=/media/* --exclude=/cdrom/* --exclude=/swapfile --exclude=/lost+found / /media/ely/ely_linux_backup
 ```
 
+# Backup 7550
+
+```
+# Home
+sudo rsync -aAXv --dry-run --delete /home/ /media/pierre/HOME_Bck
+
+```
+
 # Linux Mint - My fstab
 
 ```
