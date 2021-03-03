@@ -84,7 +84,10 @@ menuentry 'linux mint ssd' --id linux-mint-ssd {
 GRUB_DEFAULT=6
 ```
 
----
+## Entering Grub
+
+ - After BIOS type ESC (only once) ... Now you should see GRUB
+ - If that did not work, press ESC a lot of times after the BIOS. Now you should see GRUB command prompt: Just type **normal** at the prompt and press ESC a lot of times to enter the GRUB.
 
 # Mount by sshfs
 
