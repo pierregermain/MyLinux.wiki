@@ -27,7 +27,7 @@ wmctrl -a " Google Chrome" && sleep 0.5s \
 && xdotool key Ctrl+c \
 && xdotool key Tab \
 && xdotool key End \
-&& xdotool key Space \
+&& xdotool key space \
 && xdotool key Ctrl+v ;
 
 ```
