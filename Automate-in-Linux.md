@@ -20,7 +20,7 @@ xdotool click 1 \
 wmctrl -a " Google Chrome" && sleep 0.5s \
 && xdotool key Ctrl+a \
 && xdotool key Ctrl+c \
-&& xdotool key --reapeat 3 Tab \
+&& xdotool key --repeat 3 Tab \
 && xdotool key Ctrl+v \
 && xdotool key Shift+Tab \
 && xdotool key Ctrl+a \
