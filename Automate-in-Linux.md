@@ -17,7 +17,7 @@ xdotool click 1 \
 
 ## Copiar y pegar dos campos a un campo
 ```
-wmctrl -a " Google Chrome" && sleep 0.5s &&
+wmctrl -a " Google Chrome" && sleep 0.5s \
 && xdotool key Ctrl+a \
 && xdotool key Ctrl+c \
 && xdotool key --reapeat 3 Tab \
