@@ -8,11 +8,24 @@ Ejemplos
 ## Paste y siguiente pestaña en chrome
 ```
 xdotool click 1 \
+&& xdotool key --clearmodifiers ctrl+a \
+&& xdotool key --clearmodifiers ctrl+c \
+&& xdotool key --reapeat 3 --clearmodifiers Tab \
 && xdotool key --clearmodifiers ctrl+v \
-&& xdotool key --clearmodifiers key Escape \
-&& xdotool key --clearmodifiers ctrl+Tab \
-&& xdotool key --clearmodifiers super+Right
+&& xdotool key --clearmodifiers shift+Tab \
+&& xdotool key --clearmodifiers ctrl+a \
+&& xdotool key --clearmodifiers ctrl+c \
+&& xdotool key --clearmodifiers Tab
+&& xdotool key --clearmodifiers End
+&& xdotool key --clearmodifiers space 
+&& xdotool key --clearmodifiers ctrl+v \
+
 ```
+
+## Copiar dos líneas y pegarlas en otro campo
+
+
+
 ## Click y siguiente pestaña
 ```
 while true; do sleep 1; xdotool key click 1; sleep 1; xdotool key --clearmodifiers ctrl+Tab; done
