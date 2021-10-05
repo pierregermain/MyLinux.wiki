@@ -5,7 +5,7 @@ Requisitos:
 
 Ejemplos
 
-Paste y siguiente pestaña en chrome
+## Paste y siguiente pestaña en chrome
 ```
 xdotool click 1 \
 && xdotool key --clearmodifiers ctrl+v \
