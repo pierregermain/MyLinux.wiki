@@ -5,7 +5,16 @@ Requisitos:
 
 Ejemplos
 
-## Paste y siguiente pestaña en chrome
+Paste y siguiente pestaña en chrome
+```
+xdotool click 1 \
+&& xdotool key --clearmodifiers ctrl+v \
+&& xdotool key --clearmodifiers key Escape \
+&& xdotool key --clearmodifiers ctrl+Tab \
+&& xdotool key --clearmodifiers super+Right
+```
+
+## Copiar y pegar dos campos a un campo
 ```
 xdotool click 1 \
 && xdotool key --clearmodifiers ctrl+a \
