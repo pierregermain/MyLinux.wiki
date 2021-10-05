@@ -2,6 +2,7 @@ Requisitos:
 
  - xdotools
  - xclip
+ - wmctrl
 
 Ejemplos
 
@@ -16,18 +17,18 @@ xdotool click 1 \
 
 ## Copiar y pegar dos campos a un campo
 ```
-xdotool click 1 \
-&& xdotool key --clearmodifiers ctrl+a \
-&& xdotool key --clearmodifiers ctrl+c \
-&& xdotool key --reapeat 3 --clearmodifiers Tab \
-&& xdotool key --clearmodifiers ctrl+v \
-&& xdotool key --clearmodifiers shift+Tab \
-&& xdotool key --clearmodifiers ctrl+a \
-&& xdotool key --clearmodifiers ctrl+c \
-&& xdotool key --clearmodifiers Tab
-&& xdotool key --clearmodifiers End
-&& xdotool key --clearmodifiers space 
-&& xdotool key --clearmodifiers ctrl+v \
+wmctrl -a " Google Chrome" && sleep 0.5s &&
+&& xdotool key Ctrl+a \
+&& xdotool key Ctrl+c \
+&& xdotool key --reapeat 3 Tab \
+&& xdotool key Ctrl+v \
+&& xdotool key Shift+Tab \
+&& xdotool key Ctrl+a \
+&& xdotool key Ctrl+c \
+&& xdotool key Tab
+&& xdotool key End
+&& xdotool key Space 
+&& xdotool key Ctrl+v \
 
 ```
 
