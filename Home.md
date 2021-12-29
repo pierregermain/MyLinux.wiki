@@ -11,7 +11,7 @@ http://xahlee.info/linux/why_tiling_window_manager_sucks.html
 sudo rsync -aAXvS --dry-run --delete --exclude=/timeshift/* --exclude=/dev/* --exclude=/proc/* --exclude=/sys/* --exclude=/tmp/* --exclude=/home/* --exclude=/run/* --exclude=/mnt/* --exclude=/media/* --exclude=/cdrom/* --exclude=/lost+found / /media/pierre/lin_bck
 
 # Home
-sudo rsync -aAXv --dry-run --delete /home/ /media/pierre/HOME_Bck
+sudo rsync -aAXv --delete --exclude=/pierre/.cache/* /home/ /media/pierre/HOME_Bck
 
 # Muz
 sudo rsync -aAXv --dry-run --delete /media/pierre/muz/ /media/pierre/MUZ_Bck
