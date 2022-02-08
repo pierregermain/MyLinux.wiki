@@ -12,7 +12,7 @@ sudo rsync -aAXvS --dry-run --delete --exclude=/timeshift/* --exclude=/dev/* --e
 
 # Home
 sudo rsync -aAXv --delete --exclude=/pierre/.cache/* --exclude=/pierre/.config/slack/* /home/ /media/pierre/HOME_Bck
-sudo rsync -aAXv --delete --exclude=/pierre/.steam/* --exclude=/pierre/.cache/* --exclude=/pierre/.config/slack/* /home/ /media/pierre/HOME_Bck
+sudo rsync -aAXv --delete --exclude=/pierre/.steam/* --exclude=/pierre/.cache/* --exclude=/pierre/.config/Slack/* /home/ /media/pierre/HOME_Bck
 
 
 
