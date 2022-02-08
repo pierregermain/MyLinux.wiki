@@ -18,6 +18,8 @@ sudo rsync -aAXv --delete --exclude=/pierre/.steam/* --exclude=/pierre/.cache/* 
 
 # Muz
 sudo rsync -aAXv --dry-run --delete /media/pierre/muz/ /media/pierre/MUZ_Bck
+sudo rsync -aAXv --dry-run --delete /media/pierre/muz/ /media/pierre/MUZ_Bck --exclude=.Trash-1000/files/*
+
 ```
 
 # Backup Ely's Dell
