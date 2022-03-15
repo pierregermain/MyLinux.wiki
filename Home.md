@@ -26,7 +26,7 @@ sudo rsync -aAXv --dry-run --delete /media/pierre/muz/ /media/pierre/MUZ_Bck --e
 ```
 mkdir <destination-folder>
 cd <sd-card>
-sudo rsync -aAXv --dry-run ./ /home/<destination-folder>/ --exclude=.Trash-1000/files/*
+sudo rsync -aAXv --delete ./ /home/pierre/destination-folder/ --exclude=.Trash-1000/files/* --exclude=/Android/data/com.spotify.music/*
 
 ```
 
