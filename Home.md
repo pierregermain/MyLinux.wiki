@@ -21,6 +21,15 @@ sudo rsync -aAXv --dry-run --delete /media/pierre/muz/ /media/pierre/MUZ_Bck
 sudo rsync -aAXv --dry-run --delete /media/pierre/muz/ /media/pierre/MUZ_Bck --exclude=.Trash-1000/files/*
 
 ```
+# Backup SD
+
+```
+mkdir <destination-folder>
+cd <sd-card>
+sudo rsync -aAXv --dry-run ./ /home/<destination-folder>/ --exclude=.Trash-1000/files/*
+
+```
+
 
 # Backup Ely's Dell
 ```
