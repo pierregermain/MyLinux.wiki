@@ -1,4 +1,4 @@
-### Linux Mint, i3wm
+### Linux Mint, i3wm, xfce
 
 Para configurar tu teclado para que use US Internacional
 
