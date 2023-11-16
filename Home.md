@@ -12,14 +12,14 @@ sudo rsync -aAXvS --dry-run --delete --exclude=/timeshift/* --exclude=/dev/* --e
 
 # Home
 sudo rsync -aAXv --delete --exclude=/pierre/.cache/* --exclude=/pierre/.config/slack/* /home/ /media/pierre/HOME_Bck
-sudo rsync -aAXv --delete --exclude=/pierre/.steam/* --exclude=/pierre/.cache/* --exclude=/pierre/.config/Slack/* /home/ /media/pierre/HOME_Bck
+sudo rsync -aAXv --delete --exclude=/pierre/.steam/* --exclude=/pierre/.cache/* --exclude=grau/* --exclude=/pierre/.config/Slack/* /home/ /media/pierre/HOME_Bck
 
 
 
 # Muz
 sudo rsync -aAXv --dry-run --delete /media/pierre/muz/ /media/pierre/MUZ_Bck
 sudo rsync -aAXv --dry-run --delete /media/pierre/muz/ /media/pierre/MUZ_Bck --exclude=.Trash-1000/files/*
-sudo rsync -aAXv --dry-run --delete /media/pierre/muz/ /media/pierre/MUZ_Bck --exclude=.Trash-1000/files/* /media/pierre/MUZ/P2P/* /media/pierre/MUZ/P2P2/*
+sudo rsync -aAXv --dry-run --delete /media/pierre/muz/ /media/pierre/MUZ_Bck --exclude=.Trash-1000/files/* --exclude=/media/pierre/MUZ/P2P/* --exclude=/media/pierre/MUZ/P2P2/*
 
 ```
 # Backup SD
