@@ -11,8 +11,9 @@ http://xahlee.info/linux/why_tiling_window_manager_sucks.html
 sudo rsync -aAXvS --dry-run --delete --exclude=/timeshift/* --exclude=/dev/* --exclude=/proc/* --exclude=/sys/* --exclude=/tmp/* --exclude=/home/* --exclude=/run/* --exclude=/mnt/* --exclude=/media/* --exclude=/cdrom/* --exclude=/lost+found --exclude= / /media/pierre/lin_bck
 
 # Home
-sudo rsync -aAXv --delete --exclude=/pierre/.cache/* --exclude=/pierre/.config/slack/* /home/ /media/pierre/HOME_Bck
-sudo rsync -aAXv --delete --exclude=/pierre/.steam/* --exclude=/pierre/.cache/* --exclude=grau/* --exclude=/pierre/.config/Slack/* /home/ /media/pierre/HOME_Bck
+sudo rsync -aAXv --dry-run --delete /home/ /media/pierre/HOME_Bck --exclude=/pierre/.steam/* --exclude=/pierre/.cache/* --exclude=grau/* --exclude=/pierre/.config/Slack/* --exclude='pierre/VirtualBox VM'
+
+
 
 
 
