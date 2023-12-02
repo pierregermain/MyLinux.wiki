@@ -8,7 +8,7 @@ http://xahlee.info/linux/why_tiling_window_manager_sucks.html
 
 ```
 # Linux
-sudo rsync -aAXvS --dry-run --delete --exclude=/timeshift/* --exclude=/dev/* --exclude=/proc/* --exclude=/sys/* --exclude=/tmp/* --exclude=/home/* --exclude=/run/* --exclude=/mnt/* --exclude=/media/* --exclude=/cdrom/* --exclude=/lost+found --exclude= / /media/pierre/lin_bck
+sudo rsync -aAXvS --dry-run --delete / /media/pierre/lin_bck --exclude=/timeshift/* --exclude=/dev/* --exclude=/proc/* --exclude=/sys/* --exclude=/tmp/* --exclude=/home/* --exclude=/run/* --exclude=/mnt/* --exclude=/media/* --exclude=/cdrom/* --exclude=/lost+found
 
 # Home
 sudo rsync -aAXv --dry-run --delete /home/ /media/pierre/HOME_Bck --exclude=/pierre/.steam/* --exclude=/pierre/.cache/* --exclude=grau/* --exclude=/pierre/.config/Slack/* --exclude=pierre/VirtualBox\ VM/*
