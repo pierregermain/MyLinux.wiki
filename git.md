@@ -27,6 +27,11 @@
 - [Prepend Issue number to commit messages](#prepend-issue-number-to-commit-messages)
 - [Undo public commit](#undo-public-commit)
 
+# Git log only one branch
+```
+git log --graph production
+```
+
 # The seven rules of a [great Git commit message](https://chris.beams.io/posts/git-commit/)
 
 Example:
