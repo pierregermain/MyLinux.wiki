@@ -11,7 +11,7 @@ http://xahlee.info/linux/why_tiling_window_manager_sucks.html
 sudo rsync -aAXvS --dry-run --delete / /media/pierre/lin_bck --exclude=/timeshift/* --exclude=/dev/* --exclude=/proc/* --exclude=/sys/* --exclude=/tmp/* --exclude=/home/* --exclude=/run/* --exclude=/mnt/* --exclude=/media/* --exclude=/cdrom/* --exclude=/lost+found
 
 # Home
-sudo rsync -aAXv --dry-run --delete /home/ /media/pierre/HOME_Bck --exclude=/pierre/.steam/* --exclude=/pierre/.cache/* --exclude=grau/* --exclude=/pierre/.config/Slack/* --exclude=pierre/VirtualBoxVMs/*
+sudo rsync -aAXv --dry-run --delete /home/ /media/pierre/HOME_Bck --exclude=/pierre/.steam/* --exclude=/pierre/.cache/* --exclude=grau/* --exclude=/pierre/.config/Slack/* --exclude=/pierre/.config/google-chrome/* --exclude=/pierre/.config/microsoft-edge/* --exclude=pierre/VirtualBoxVMs/*
 
 # Muz
 sudo rsync -aAXv --dry-run --delete /media/pierre/muz/ /media/pierre/MUZ_Bck --exclude=.Trash-1000/files/* --exclude=/media/pierre/MUZ/P2P/* --exclude=/media/pierre/MUZ/P2P2/* --exclude=INSTALLERS/WINDOWS/msedge.win10.virtualbox --exclude=P2P/* --exclude=P2P2/* --exclude=SteamLibrary/*
