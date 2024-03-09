@@ -154,3 +154,8 @@ Put `i3` in processes and remove process `xfwm4`. Save Session.
 # Share mouse and keyboard between computers
 
 https://github.com/debauchee/barrier
+
+## Between OSX and Linux
+
+OSX: Server v. 2.4.0
+Linux: Client v. 2.4.0
