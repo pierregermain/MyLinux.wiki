@@ -464,7 +464,9 @@ Bajamos el commit bueno
 # Git push force
 
 ```
-git push origin TU-RAMA --force
+git push origin TU-RAMA --force-with-lease
 ```
 
-hace que el commit anterior sea cambiado por el actual
+hace que el commit anterior sea cambiado por el actual.
+
+--force-with-lease is a safer alternative to the --force option in Git. It allows you to force-push your changes to a remote branch but with an additional check to prevent overwriting changes that you are not aware of.
