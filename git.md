@@ -26,6 +26,7 @@
 - [Parches](#parches)
 - [Prepend Issue number to commit messages](#prepend-issue-number-to-commit-messages)
 - [Undo public commit](#undo-public-commit)
+- [push force](#git-push-force)
 
 # Git log only one branch
 ```
