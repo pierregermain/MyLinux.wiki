@@ -459,3 +459,11 @@ Bajamos el commit bueno
    git pull origin master 
    git push origin master 
 ```
+
+# Git push force
+
+```
+git push origin TU-RAMA --force
+```
+
+hace que el commit anterior sea cambiado por el actual
