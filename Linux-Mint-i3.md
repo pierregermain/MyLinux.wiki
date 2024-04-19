@@ -4,6 +4,9 @@ https://github.com/pierregermain/MyTux/blob/master/dotfiles/i3-dependencies.sh
 
 # Howto install i3wm en XFCE Linux Mint
 
+https://github.com/MarkHedleyJones/dmenu-extended
+
+
 Install dependencies
 
 ```
