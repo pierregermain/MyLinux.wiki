@@ -4,6 +4,16 @@ https://github.com/pierregermain/MyTux/blob/master/dotfiles/i3-dependencies.sh
 
 # Howto install
 
+i3wm en XFCE Linux Mint
+Get
+
+https://github.com/pierregermain/MyTux/tree/ce2330dd9ffe084718d06dbcbf341ebde458741f/dotfiles/i3/.i3
+
+i3-dependencies.sh
+sudo apt-get intall i3 i3lock suckless-tools i3status dunst
+Put i3 in processes and remove process xfwm4. Save Session.
+
+
 # Postinstall
 
 delete
