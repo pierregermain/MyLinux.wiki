@@ -1,3 +1,11 @@
+# Dependencies
+
+https://github.com/pierregermain/MyTux/blob/master/dotfiles/i3-dependencies.sh
+
+# Howto install
+
+# Postinstall
+
 delete
  - /tmp
  - ~/.cache
