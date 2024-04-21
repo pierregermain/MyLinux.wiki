@@ -4,7 +4,7 @@ https://github.com/SolarLune/Grout basado en gtile
 
 ```
 done pone: 
-		ch = (tileCoords[3] * self.h) - (margin * 2) - 60
+		ch = (tileCoords[3] * self.h) - (margin * 2) - 68
 poner:
 		ch = (tileCoords[3] * self.h) - (margin * 2) 
 ```
