@@ -1,6 +1,14 @@
 # Advanced tiling in xfce
 
-https://github.com/SolarLune/Grout basado en gtile https://github.com/grocid/gtile
+https://github.com/SolarLune/Grout basado en gtile 
+
+done pone: 
+		ch = (tileCoords[3] * self.h) - (margin * 2) - 60
+poner:
+		ch = (tileCoords[3] * self.h) - (margin * 2) 
+
+
+https://github.com/grocid/gtile
 
 # keyboard new
 ```
