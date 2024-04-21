@@ -5,7 +5,7 @@ https://github.com/SolarLune/Grout basado en gtile https://github.com/grocid/gti
 # keyboard new
 ```
 f1 - max / restore
-f2 - fill window
+f2 - fill window (shift fill vertically)
 f3 - cyle windows in same app
 f4 - alt tab (shift alt tab reverse)
 
