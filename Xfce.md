@@ -2,7 +2,28 @@
 
 https://github.com/SolarLune/Grout basado en gtile https://github.com/grocid/gtile
 
-# keyboard
+# keyboard new
+```
+f1 - max / restore
+f2 - fill window
+f3 - cyle windows in same app
+f4 - alt tab (shift alt tab reverse)
+
+f5 - tile left (shift grout 1)
+f6 - tile right (shift grout 3)
+f7 - move to monitor 
+f8 - move to monitor
+
+f9 - terminal
+f10 - phpstorm
+f11 - chrome
+f12 - close
+
+INS, HOME, DEL , END tile 1/4
+PgU, PgD tile 1/2 
+```
+
+# keyboard old
 ```
 1
 jumpapp chrome
