@@ -8,7 +8,9 @@ done pone:
 poner:
 		ch = (tileCoords[3] * self.h) - (margin * 2) 
 ```
+NOta: seguramente se pueda hacer desde el config
 
+Otro:
 https://github.com/grocid/gtile
 
 ## Alternative
