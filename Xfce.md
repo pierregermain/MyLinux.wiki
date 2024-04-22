@@ -17,6 +17,10 @@ MR
 https://gitlab.xfce.org/xfce/xfwm4/-/merge_requests/59  
 
 https://gitlab.xfce.org/xfce/xfwm4/-/issues/?search=tiling&sort=created_date&state=opened&first_page_size=20
+
+Intentar hacerlo con xdotool: Tendre que ver en que monitor estoy, ver que tantos pixeles hay, y luego ejecutar
+https://eckyputrady.medium.com/using-xdotool-as-a-tiling-window-solution-fea360a16c85
+
 ## Alternative
 
 https://github.com/blrsn/zentile
