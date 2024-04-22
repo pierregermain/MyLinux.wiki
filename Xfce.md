@@ -13,6 +13,9 @@ NOta: seguramente se pueda hacer desde el config
 Otro:
 https://github.com/grocid/gtile
 
+MR
+https://gitlab.xfce.org/xfce/xfwm4/-/merge_requests/59
+
 ## Alternative
 
 https://github.com/blrsn/zentile
