@@ -1,6 +1,6 @@
 # Advanced tiling in xfce
 
-https://github.com/SolarLune/Grout basado en gtile 
+https://github.com/SolarLune/Grout basado en (gtile)[https://github.com/grocid/gtile]
 
 En el config usar
 ```
@@ -12,8 +12,7 @@ bottomBorder = 67
 
 ## Otros
 
-Otro:
-https://github.com/grocid/gtile
+
 
 MR
 https://gitlab.xfce.org/xfce/xfwm4/-/merge_requests/59  
