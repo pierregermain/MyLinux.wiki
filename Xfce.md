@@ -2,13 +2,12 @@
 
 https://github.com/SolarLune/Grout basado en gtile 
 
+En el config usar
 ```
-done pone: 
-		ch = (tileCoords[3] * self.h) - (margin * 2) - 68
-poner:
-		ch = (tileCoords[3] * self.h) - (margin * 2) 
+bottomBorder = 67
 ```
-NOta: seguramente se pueda hacer desde el config
+
+## Otros
 
 Otro:
 https://github.com/grocid/gtile
