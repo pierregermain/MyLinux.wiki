@@ -1,6 +1,6 @@
 # Advanced tiling in xfce
 
-https://github.com/SolarLune/Grout basado en (gtile)[https://github.com/grocid/gtile]
+[Grout](https://github.com/SolarLune/Grout) basado en [gtile](https://github.com/grocid/gtile)
 
 En el config usar
 ```
