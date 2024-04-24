@@ -14,8 +14,8 @@ bottomBorder = 67
 
 
 
-MR
-https://gitlab.xfce.org/xfce/xfwm4/-/merge_requests/59  
+[MR Window Fences](
+https://gitlab.xfce.org/xfce/xfwm4/-/merge_requests/59  )
 
 https://gitlab.xfce.org/xfce/xfwm4/-/issues/?search=tiling&sort=created_date&state=opened&first_page_size=20
 
