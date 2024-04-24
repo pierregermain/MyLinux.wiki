@@ -7,6 +7,8 @@ En el config usar
 bottomBorder = 67
 ```
 
+Luego hice pequeño script para hacer pequeña la ventana, usando atajo Fill y Grout se hacen cosas muy chulas en XFCE.
+
 ## Otros
 
 Otro:
