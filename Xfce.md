@@ -25,6 +25,7 @@ https://eckyputrady.medium.com/using-xdotool-as-a-tiling-window-solution-fea360a
 
 [Issue Fill vertical y horizontal not working](https://gitlab.xfce.org/xfce/xfwm4/-/issues/743)
 
+[Quicktile](https://ssokolow.com/quicktile/)
 
 ## Alternative
 
