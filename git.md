@@ -471,7 +471,7 @@ hace que el commit anterior sea cambiado por el actual.
 
 --force-with-lease is a safer alternative to the --force option in Git. It allows you to force-push your changes to a remote branch but with an additional check to prevent overwriting changes that you are not aware of.
 
-## Git push to las commit
+## Git push to last commit
 
 Imagine you pushed your branch with a commit and forgot to commit something but you do not want to create a new commit: So you can do the following:
 
