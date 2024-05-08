@@ -480,3 +480,10 @@ git add your-modified-file
 git commit --amend --no-edit
 git push origin your-branch --force
 ```
+
+# Some tricks
+
+ - Disable pager in git
+```
+ git config --global core.pager cat 
+```
