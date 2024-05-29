@@ -481,6 +481,12 @@ git commit --amend --no-edit
 git push origin your-branch --force
 ```
 
+Alternatives:
+```
+Use --force-with-lease if you want to keep to original author of the commit
+Use +your-branch if you do not want to use --force
+```
+
 # Some tricks
 
  - Disable pager in git
