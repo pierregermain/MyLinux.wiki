@@ -111,3 +111,24 @@ fi
 # Move the cursor
 xdotool mousemove $x_new $y
 ```
+
+# Script to make window smaller
+
+```
+pierre@7550 ~/Scripts/windows-manager$ cat windowsizesmall.sh                                                                                                                                                     
+#!/bin/bash
+# Script to make window  15% smaller (15% = 85/100)
+
+win_id=$(xdotool getactivewindow) # Get active window id
+
+# Use xwininfo, grep, and awk to extract window width and height
+win_info=$(xwininfo -id $win_id)
+win_width=$(echo "${win_info}" | grep 'Width:' | awk '{print $2}')
+win_height=$(echo "${win_info}" | grep 'Height:' | awk '{print $2}')
+
+new_width=$((win_width * 85 / 100))
+new_height=$((win_height * 85 / 100))
+
+xdotool windowsize $win_id $new_width $new_height
+
+```
