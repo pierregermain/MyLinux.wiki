@@ -1,1 +1,1 @@
-Fish CookbookÑ https://github.com/jorgebucaran/cookbook.fish
+Fish Cookbook https://github.com/jorgebucaran/cookbook.fish
