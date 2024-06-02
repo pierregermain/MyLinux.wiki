@@ -1,1 +1,0 @@
-Fish Cookbook https://github.com/jorgebucaran/cookbook.fish
