@@ -117,6 +117,12 @@ Howto config:
 
 ---
 
+# Mount macOS in Linux
+
+```
+sudo  mount -v  -t  cifs  //matts-macbook-pro.local/matt /mnt/macbook -o user="Matt Groening" 
+```
+
 # Recent Files
 
 recent:///
