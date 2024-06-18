@@ -27,6 +27,7 @@
 - [Prepend Issue number to commit messages](#prepend-issue-number-to-commit-messages)
 - [Undo public commit](#undo-public-commit)
 - [push force](#git-push-force)
+- [Get master into my branch](#get-master-into-my-branch)
 
 # Git log only one branch
 ```
@@ -487,3 +488,9 @@ git push origin your-branch --force-with-lease
 ```
  git config --global core.pager cat 
 ```
+
+# Get master into my branch
+
+1. Commit all your changes
+2. `git fetch origin`
+3. `git rebase origin/master`
