@@ -6,13 +6,27 @@ Requisitos:
 
 Ejemplos
 
+## Copiar desde Google Calc Issues
+```
+#Copy "Nr"
+xdotool key --clearmodifiers ctrl+c \
+&& xdotool key --clearmodifiers ctrl+Tab \
+xdotool key --clearmodifiers ctrl+a \
+xdotool key --clearmodifiers ctrl+a \
+xdotool key Return
+
+```
+
+
 ## Paste y siguiente pestaña en chrome
 ```
+while true; do sleep 2;
 xdotool click 1 \
 && xdotool key --clearmodifiers ctrl+v \
 && xdotool key --clearmodifiers key Escape \
 && xdotool key --clearmodifiers ctrl+Tab \
 && xdotool key --clearmodifiers super+Right
+done;
 ```
 
 ## Copiar y pegar dos campos a un campo
