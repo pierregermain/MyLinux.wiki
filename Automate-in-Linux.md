@@ -6,7 +6,7 @@ Requisitos:
 
 Ejemplos
 
-## Copiar desde Google Calc Issues
+## Copiar desde una pestaña a otra (Vert a Horizontal)
 ```
 #Copy "Nr"
 xdotool key --clearmodifiers ctrl+c \
