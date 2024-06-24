@@ -7,7 +7,7 @@ Requisitos:
 
 Ejemplos
 
-## Copiar desde Calc (Lado izquierdo) a Chrome (Lado derecho) a otra (Vert a Horizontal)
+## Copiar desde Calc (Lado izquierdo) a Chrome (Lado derecho)
 ```
 #!/bin/bash
 # Script para copiar desde Calc a Jira en Chrome
