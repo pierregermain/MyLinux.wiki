@@ -3,17 +3,125 @@ Requisitos:
  - xdotools
  - xclip
  - wmctrl
+ - zenity
 
 Ejemplos
 
-## Copiar desde una pestaña a otra (Vert a Horizontal)
+## Copiar desde Calc (Lado izquierdo) a Chrome (Lado derecho) a otra (Vert a Horizontal)
 ```
-#Copy "Nr"
-xdotool key --clearmodifiers ctrl+c \
-&& xdotool key --clearmodifiers ctrl+Tab \
-xdotool key --clearmodifiers ctrl+a \
-xdotool key --clearmodifiers ctrl+a \
-xdotool key Return
+#!/bin/bash
+# Script para copiar desde Calc a Jira en Chrome
+# Calc en un left, Jira en right
+zenity --info --text="Click on the Calc cell. Have Jira opened with \"Log another\""
+xdotool mousemove 482 374 click 1
+# Issues
+xdotool key --clearmodifiers Up;
+sleep 0.1;
+xdotool key --clearmodifiers Down;
+sleep 0.1;
+xdotool key getactivewindow key ctrl+c;
+sleep 0.1;
+xdotool key getactivewindow key Escape;
+sleep 0.1;
+xdotool key getactivewindow key ctrl+c;
+sleep 0.1;
+issue=$(xclip -selection clipboard -o)
+sleep 0.1;
+xdotool key Right
+
+# Description
+sleep 0.1;
+xdotool key --clearmodifiers ctrl+c;
+description=$(xclip -selection clipboard -o)
+xdotool key Right
+
+# Date
+sleep 0.1;
+xdotool key --clearmodifiers ctrl+c;
+mydate=$(xclip -selection clipboard -o)
+xdotool key Right
+
+# datefrom
+sleep 0.1;
+xdotool key --clearmodifiers ctrl+c;
+datefrom=$(xclip -selection clipboard -o)
+xdotool key Right
+
+# worked
+sleep 0.1;
+xdotool key --clearmodifiers ctrl+c;
+worked=$(xclip -selection clipboard -o)
+xdotool key Right
+
+# ----- Lets input the data in the Jira window -----
+
+#Description
+xdotool mousemove 1338 729 click 1
+echo "$description" | xclip -selection clipboard
+xdotool key --clearmodifiers ctrl+a;
+xdotool key --clearmodifiers ctrl+v;
+
+#Issue
+xdotool mousemove 1376 659 click 1
+echo "$issue" | xclip -selection clipboard
+xdotool key --clearmodifiers ctrl+v;
+sleep 2;
+xdotool key --clearmodifiers Return;
+sleep 2;
+
+#Date
+xdotool mousemove 1380 890 click 1
+echo "$mydate" | xclip -selection clipboard
+sleep 1;
+xdotool key --clearmodifiers ctrl+a;
+sleep 1;
+xdotool key --clearmodifiers ctrl+v;
+sleep 1;
+xdotool key --clearmodifiers Return;
+
+#from
+xdotool mousemove 1377 966 click 1
+echo "$datefrom" | xclip -selection clipboard
+xdotool key --clearmodifiers ctrl+a;
+sleep 1;
+xdotool key --clearmodifiers ctrl+v;
+sleep 1;
+xdotool key --clearmodifiers Return;
+
+#worked
+xdotool mousemove 1356 1022 click 1
+echo "$worked" | xclip -selection clipboard
+xdotool key --clearmodifiers ctrl+a;
+sleep 1;
+xdotool key --clearmodifiers ctrl+v;
+sleep 1;
+xdotool key --clearmodifiers Return;
+
+sleep 1;
+
+# Log Time
+xdotool mousemove 1478 1188 click 1
+sleep 1;
+
+#
+##Return to Calc
+xdotool mousemove 482 374 click 1
+sleep 0.1;
+xdotool key --clearmodifiers Left;
+sleep 0.1;
+xdotool key --clearmodifiers Left;
+sleep 0.1;
+xdotool key --clearmodifiers Left;
+sleep 0.1;
+xdotool key --clearmodifiers Left;
+sleep 0.1;
+xdotool key --clearmodifiers Left;
+sleep 0.1;
+xdotool key --clearmodifiers ctrl+b;
+sleep 0.1;
+xdotool key --clearmodifiers Down;
+
+
 
 ```
 
