@@ -151,7 +151,8 @@ https://github.com/pierregermain/MyTux/wiki/Linux-Mint-i3
 
 # Share mouse and keyboard between computers
 
-https://github.com/debauchee/barrier
+ - FOSS: https://github.com/debauchee/barrier
+ - https://symless.com/synergy
 
 ## Between OSX and Linux
 
