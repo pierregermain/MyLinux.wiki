@@ -117,7 +117,7 @@ Howto config:
 
 ---
 
-# Mount macOS in Linux
+# Mount macOS in Linux in the LAN
 
 ```
 sudo  mount -v  -t  cifs  //matts-macbook-pro.local/matt /mnt/macbook -o user="Matt Groening" 
