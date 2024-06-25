@@ -153,8 +153,3 @@ https://github.com/pierregermain/MyTux/wiki/Linux-Mint-i3
 
  - FOSS: https://github.com/debauchee/barrier
  - https://symless.com/synergy
-
-## Between OSX and Linux
-
-OSX: Server v. 2.4.0
-Linux: Client v. 2.4.0
