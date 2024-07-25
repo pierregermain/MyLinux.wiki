@@ -34,20 +34,20 @@ https://github.com/blrsn/zentile
 
 # keyboard new
 ```
-f1 - max / restore
-f2 - fill window (shift fill vertically)
-f3 - cyle windows in same app
-f4 - alt tab (shift alt tab reverse)
+f1 - 
+f2 - 
+f3 - make smaller
+f4 - fill or max
 
 f5 - tile left (shift grout 1)
 f6 - tile right (shift grout 3)
 f7 - move to monitor 
 f8 - move to monitor
 
-f9 - terminal
-f10 - phpstorm
-f11 - chrome
-f12 - close
+f9 - 
+f10 - 
+f11 - 
+f12 - mission control /usr/local/bin/xfdashboard
 
 INS, HOME, DEL , END tile 1/4
 PgU, PgD tile 1/2 
