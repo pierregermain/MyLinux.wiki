@@ -10,6 +10,10 @@ bottomBorder = 67
  - Luego hice pequeño script para hacer pequeña la ventana, usando atajo Fill y Grout se hacen cosas muy chulas en XFCE.
  - Para resize usar ALt + Raton derecho!
 
+## Mission Control 
+
+https://docs.xfce.org/apps/xfdashboard/start
+
 ## Otros
 
 
