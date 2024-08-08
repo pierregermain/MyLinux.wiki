@@ -7,6 +7,30 @@ Requisitos:
 
 Ejemplos
 
+## Copy / paste independientemente de si estoy o no en una terminal
+
+```
+pierre@7550 /usr/bin$ cat ctrc.sh                                                                                                                      1 ↵  
+#!/bin/bash
+# Get the window ID of the currently focused window
+WINDOW_ID=$(xdotool getwindowfocus)
+
+# Get the class of the currently focused window
+WINDOW_CLASS=$(xprop -id $WINDOW_ID WM_CLASS)
+
+# Check if the window class matches specific terminal classes
+if echo "$WINDOW_CLASS" | grep -qE '("gnome-terminal"|"x-terminal-emulator"|"xfce4-terminal"|"konsole"|"xterm"|"lxterminal"|"mate-terminal"|"terminator")'; then
+  # Simulate pressing Ctrl+C
+  echo 'terminal'
+  sleep 0.2;
+  xdotool key key ctrl+shift+c;
+else
+  echo 'no terminal'
+  sleep 0.2;
+  xdotool key getactivewindow key ctrl+c;
+fi
+```
+
 ## Copiar desde Calc (Lado izquierdo) a Chrome (Lado derecho)
 ```
 #!/bin/bash
