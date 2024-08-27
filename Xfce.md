@@ -1,6 +1,6 @@
 # Advanced tiling in xfce
 
-HAY QUE USAR QUICKTILE https://ssokolow.com/quicktile/. Luego los comandos son tipo `quicktile move-to-right`. Para ver los comando usar `quicktile --show-actions`. Tambien se puede definir los comandos en un config file (no lo he probado aun).
+HAY QUE USAR QUICKTILE https://ssokolow.com/quicktile/. Luego los comandos son tipo `quicktile move-to-right` o desde config `jumpapp quicktile left` y `jumpapp quicktile right`. Para ver los comando usar `quicktile --show-actions`. Tambien se puede definir los comandos en un config file (no lo he probado aun).
 
 ## Mission Control 
 
