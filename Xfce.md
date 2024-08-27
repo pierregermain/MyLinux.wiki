@@ -1,14 +1,6 @@
 # Advanced tiling in xfce
 
-[Grout](https://github.com/SolarLune/Grout) basado en [gtile](https://github.com/grocid/gtile)
-
-En el config usar
-```
-bottomBorder = 67
-```
-
- - Luego hice pequeño script para hacer pequeña la ventana, usando atajo Fill y Grout se hacen cosas muy chulas en XFCE.
- - Para resize usar ALt + Raton derecho!
+HAY QUE USAR QUICKTILE. Luego los comandos son tipo `quicktile move-to-right`. Para ver los comando usar `quicktile --show-actions`. Tambien se puede definir los comandos en un config file (no lo he probado aun).
 
 ## Mission Control 
 
