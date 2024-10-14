@@ -35,10 +35,15 @@ f2 -
 f3 - make smaller
 f4 - fill or max
 
-f5 - tile left (shift grout 1)
-f6 - tile right (shift grout 3)
-f7 - move to monitor 
-f8 - move to monitor
+f5 - tile left 
+f6 - tile left
+Shift F5 - jumpapp quicktile left
+Shift F6 - jumpapp quicktile right
+f7 - move to left monitor 
+f8 - move to right monitor
+Shift F7 - jumpapp quicktile move-to-top
+Shift F8 - jumpapp quicktile move-to-center
+Shift F9 - jumpapp quicktile move-to-bottom
 
 f9 - 
 f10 - 
