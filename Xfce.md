@@ -28,12 +28,14 @@ https://eckyputrady.medium.com/using-xdotool-as-a-tiling-window-solution-fea360a
 https://github.com/blrsn/zentile
 
 
-# keyboard new
+# keyboard shortcuts
 ```
 f1 - 
 f2 - 
 f3 - make smaller
 f4 - fill or max
+Shift F3 - jumpapp quicktile trigger-rezize
+Shift F4 - jumpapp quicktile trigger-move
 
 f5 - tile left 
 f6 - tile left
