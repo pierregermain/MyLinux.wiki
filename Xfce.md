@@ -43,9 +43,9 @@ Shift F5 - jumpapp quicktile left
 Shift F6 - jumpapp quicktile right
 f7 - move to left monitor 
 f8 - move to right monitor
-Shift F7 - jumpapp quicktile move-to-top
-Shift F8 - jumpapp quicktile move-to-center
-Shift F9 - jumpapp quicktile move-to-bottom
+Shift F7 - jumpapp quicktile move-to-top && jumpapp quicktile horizontal-maximize
+Shift F8 - jumpapp quicktile move-to-center && jumpapp quicktile horizontal-maximize
+Shift F9 - jumpapp quicktile move-to-bottom && jumpapp quicktile horizontal-maximize
 
 f9 - 
 f10 - 
