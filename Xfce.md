@@ -56,57 +56,23 @@ INS, HOME, DEL , END tile 1/4
 PgU, PgD tile 1/2 
 ```
 
-# keyboard old
-```
-1
-jumpapp chrome
-
-2
-jumpapp slack
-
-3
-jumpapp xreader
-
-4
-jumpapp /usr/bin/xfce4-terminal
-
-5
-jumpapp thunar
-
-6
-wmctrl -xa phpstorm
-
-7
-jumpapp spotify
-
-8
-wmctrl -xa gimp
-
-9
-jumpapp zoom
-
-0
-jumpass spotify
-
--
-/usr/bin/move-to-next-monitor
-
-Return
-/usr/bin/xfce4-terminal
-
-J
-xdotool getactivewindow windowmove 1 1;xdotool getactivewindow windowsize 1195 1025
-
-K
-xdotool getactivewindow windowmove 1200 1;xdotool getactivewindow windowsize 800 1025
-
-D
-xfce4-appfinder
-
-Shift+Super+Delete
-xflock4
+# Some scripts used
 
 ```
+/usr/bin$ cat open-teams.sh                                                                                                                                         
+#!/bin/bash
+
+# Check if a window with the class WebApp-TeamsEdge4218 already exists
+# wmctrl -lx list all the windows
+if wmctrl -lx | grep -q "WebApp-TeamsChromeDecember1920"; then
+  # If the window exists, bring it to the front
+  wmctrl -x -a WebApp-TeamsChromeDecember1920
+else
+  # If the window does not exist, launch a new instance
+  google-chrome-stable --app="http://teams.microsoft.com" --class=WebApp-TeamsChromeDecember1920 --user-data-dir=/home/pierre/.local/share/ice/profiles/TeamsChromeDecember1920
+fi
+```
+
 
 
 
