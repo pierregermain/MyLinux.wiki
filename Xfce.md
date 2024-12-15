@@ -52,8 +52,18 @@ f10 -
 f11 - 
 f12 - mission control /usr/local/bin/xfdashboard
 
-INS, HOME, DEL , END tile 1/4
-PgU, PgD tile 1/2 
+1 jumpapp chrome
+2 /usr/bin/open-teams.sh
+3 jumpapp obsidian
+4 jumpapp terminator
+5 jumpapp "/home/<link-to>/phpstorm.sh"
+6 
+7 /usr/bin/ctrc.sh
+8 /usr/bin/ctrv.sh
+9
+0
+Calculator - /usr/bin/slock
+Print - xfce4-screenshooter
 ```
 
 # Some scripts used
