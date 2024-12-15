@@ -81,6 +81,52 @@ else
   # If the window does not exist, launch a new instance
   google-chrome-stable --app="http://teams.microsoft.com" --class=WebApp-TeamsChromeDecember1920 --user-data-dir=/home/pierre/.local/share/ice/profiles/TeamsChromeDecember1920
 fi
+
+
+
+
+/usr/bin$ cat ctrc.sh                                                                                                                                               
+#!/bin/bash
+# Get the window ID of the currently focused window
+WINDOW_ID=$(xdotool getwindowfocus)
+
+# Get the class of the currently focused window
+WINDOW_CLASS=$(xprop -id $WINDOW_ID WM_CLASS)
+
+# Check if the window class matches specific terminal classes
+if echo "$WINDOW_CLASS" | grep -qE '("gnome-terminal"|"x-terminal-emulator"|"xfce4-terminal"|"konsole"|"xterm"|"lxterminal"|"mate-terminal"|"terminator")'; then
+  # Simulate pressing Ctrl+C
+  echo 'terminal'
+  sleep 0.2;
+  xdotool key key ctrl+shift+c;
+else
+  echo 'no terminal'
+  sleep 0.2;
+  xdotool key getactivewindow key ctrl+c;
+fi
+
+
+
+cat ctrv.sh                                                                                                                                               
+#!/bin/bash
+# Get the window ID of the currently focused window
+WINDOW_ID=$(xdotool getwindowfocus)
+
+# Get the class of the currently focused window
+WINDOW_CLASS=$(xprop -id $WINDOW_ID WM_CLASS)
+
+# Check if the window class matches specific terminal classes
+if echo "$WINDOW_CLASS" | grep -qE '("gnome-terminal"|"x-terminal-emulator"|"xfce4-terminal"|"konsole"|"xterm"|"lxterminal"|"mate-terminal"|"terminator")'; then
+  # Simulate pressing Ctrl+v
+  echo 'terminal'
+  sleep 0.2;
+  xdotool key key ctrl+shift+v;
+else
+  echo 'no terminal'
+  sleep 0.2;
+  xdotool key getactivewindow key ctrl+v;
+fi
+
 ```
 
 
