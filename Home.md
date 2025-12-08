@@ -4,10 +4,16 @@ A must read!
 
 http://xahlee.info/linux/why_tiling_window_manager_sucks.html
 
+# Backup Windows
+
+Solo C (una vez que tenemos las otras particiones). 
+El C lo hemos dividido en dos particiones (Uno para linux).
+Lo mejor es hacerlo con Easyclone.
+
 # Backup 7550
 
 ```
-# Linux
+# Linux (HDD de Windows)
 sudo rsync -aAXvS --dry-run --delete / /media/pierre/lin_bck1 --exclude=/timeshift/* --exclude=/dev/* --exclude=/proc/* --exclude=/sys/* --exclude=/tmp/* --exclude=/home/* --exclude=/run/* --exclude=/mnt/* --exclude=/media/* --exclude=/cdrom/* --exclude=/lost+found
 
 # Home
