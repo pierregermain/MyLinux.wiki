@@ -22,6 +22,12 @@ sudo rsync -aAXv --dry-run --delete /home/ /media/pierre/HOME_Bck --exclude=/pie
 # Muz
 sudo rsync -aAXv --dry-run --delete /media/pierre/muz/ /media/pierre/MUZ_Bck --exclude=.Trash-1000/files/* --exclude=/media/pierre/MUZ/P2P/* --exclude=/media/pierre/MUZ/P2P2/* --exclude=INSTALLERS/WINDOWS/msedge.win10.virtualbox --exclude=P2P/* --exclude=P2P2/* --exclude=SteamLibrary/*
 
+# Backup MacPierre
+
+```
+sudo rsync -aHvS --dry-run --delete ~/immich-app/ /Volumes/MacPierre/immich-app/
+sudo rsync -aHvS --dry-run --delete ~/Pictures/ /Volumes/MacPierre/Pictures/
+```
 
 ```
 # Backup SD
